@@ -1,0 +1,1582 @@
+date,brand,batch,score,dealer,group,share_pct
+2025-11-30,Audi,B04,11.6923,Southern Sales & Service,Premium,2.79882869678514
+2025-12-07,Audi,B04,18.7692,Southern Sales & Service,Premium,4.166690716252918
+2025-12-14,Audi,B04,14.4615,Southern Sales & Service,Premium,3.5698733937235985
+2025-12-21,Audi,B04,17.2308,Southern Sales & Service,Premium,4.516028930597388
+2025-12-28,Audi,B04,10.4615,Southern Sales & Service,Premium,2.769889109118512
+2026-01-04,Audi,B04,14.7692,Southern Sales & Service,Premium,3.388600881726376
+2026-01-11,Audi,B04,13.5385,Southern Sales & Service,Premium,3.07548284637715
+2026-01-18,Audi,B04,16.0,Southern Sales & Service,Premium,3.5211329597411263
+2026-01-25,Audi,B04,15.0769,Southern Sales & Service,Premium,3.4868373733535587
+2026-02-01,Audi,B04,13.8462,Southern Sales & Service,Premium,3.0542598655403905
+2026-02-08,Audi,B04,17.5385,Southern Sales & Service,Premium,4.39231484521526
+2026-02-15,Audi,B04,12.0,Southern Sales & Service,Premium,2.919378444866565
+2026-02-22,Audi,B04,13.5385,Southern Sales & Service,Premium,3.162065398477229
+2026-03-01,Audi,B04,11.6923,Southern Sales & Service,Premium,2.6585499451000327
+2026-03-08,Audi,B04,13.5385,Southern Sales & Service,Premium,2.891102276920554
+2026-03-15,Audi,B04,11.6923,Southern Sales & Service,Premium,2.6822917084855926
+2026-03-22,Audi,B04,10.4615,Southern Sales & Service,Premium,2.209953037837801
+2026-03-29,Audi,B04,15.6923,Southern Sales & Service,Premium,3.471505089467197
+2026-04-05,Audi,B04,12.9231,Southern Sales & Service,Premium,2.948530594504317
+2026-04-12,Audi,B04,12.3077,Southern Sales & Service,Premium,2.656997217727102
+2026-04-19,Audi,B04,16.6154,Southern Sales & Service,Premium,3.971246145366816
+2026-04-26,Audi,B04,13.8462,Southern Sales & Service,Premium,3.3590396671964164
+2026-05-03,Audi,B04,16.6154,Southern Sales & Service,Premium,4.02887041098096
+2026-05-10,Audi,B04,16.3077,Southern Sales & Service,Premium,3.931495066013109
+2026-05-17,Audi,B04,17.5385,Southern Sales & Service,Premium,4.388124529312126
+2026-05-24,Audi,B04,11.0769,Southern Sales & Service,Premium,2.5016938587457314
+2026-05-31,Audi,B04,15.6923,Southern Sales & Service,Premium,3.6543709325174576
+2026-06-07,Audi,B04,16.9231,Southern Sales & Service,Premium,3.879018788019512
+2026-06-14,Audi,B04,16.9231,Southern Sales & Service,Premium,4.10048913363474
+2026-06-21,Audi,B04,16.3077,Southern Sales & Service,Premium,4.078504400829221
+2026-06-28,Audi,B04,12.0,Southern Sales & Service,Premium,2.9960758896035915
+2026-07-05,Audi,B04,17.8462,Southern Sales & Service,Premium,4.264659213434171
+2026-07-12,Audi,B04,14.4615,Southern Sales & Service,Premium,3.5995657074130416
+2026-07-19,Audi,B04,12.9231,Southern Sales & Service,Premium,3.0323665017020116
+2026-07-26,Audi,B04,15.3846,Southern Sales & Service,Premium,3.774733921570841
+2026-08-02,Audi,B04,12.6154,Southern Sales & Service,Premium,3.0684272856869397
+2026-08-09,Audi,B04,15.0769,Southern Sales & Service,Premium,3.364121673258324
+2026-08-16,Audi,B04,16.9231,Southern Sales & Service,Premium,3.5114129063529163
+2026-08-23,Audi,B04,14.7692,Southern Sales & Service,Premium,3.4839156804276605
+2026-08-30,Audi,B04,17.2308,Southern Sales & Service,Premium,3.8155038224125972
+2026-09-06,Audi,B04,17.2308,Southern Sales & Service,Premium,3.667794555142507
+2026-09-13,Audi,B04,14.7692,Southern Sales & Service,Premium,2.932503107390626
+2026-09-20,Audi,B04,16.9231,Southern Sales & Service,Premium,3.336974017582159
+2026-09-27,Audi,B04,16.0,Southern Sales & Service,Premium,3.6007214045333984
+2026-10-04,Audi,B04,12.3077,Southern Sales & Service,Premium,2.730363388102398
+2026-10-11,Audi,B04,11.6923,Southern Sales & Service,Premium,2.630484854402394
+2026-10-18,Audi,B04,14.4615,Southern Sales & Service,Premium,3.433522758974371
+2026-10-25,Audi,B04,14.4615,Southern Sales & Service,Premium,3.2101811233403015
+2026-11-01,Audi,B04,12.0,Southern Sales & Service,Premium,2.920005002941905
+2026-11-08,Audi,B04,15.0769,Southern Sales & Service,Premium,3.6485412876916996
+2026-11-15,Audi,B04,13.5385,Southern Sales & Service,Premium,3.3250255790090524
+2025-11-30,BMW,B02,28.4118,Lafast Motors,Premium,6.801036679465977
+2025-12-07,BMW,B02,30.1029,Lafast Motors,Premium,6.682728830333203
+2025-12-14,BMW,B02,27.0588,Lafast Motors,Premium,6.679562298937739
+2025-12-21,BMW,B02,26.7206,Lafast Motors,Premium,7.0032153262135575
+2025-12-28,BMW,B02,23.6765,Lafast Motors,Premium,6.268821822113891
+2026-01-04,BMW,B02,31.4559,Lafast Motors,Premium,7.217147203335097
+2026-01-11,BMW,B02,26.3824,Lafast Motors,Premium,5.993176396665843
+2026-01-18,BMW,B02,29.4265,Lafast Motors,Premium,6.475913689988891
+2026-01-25,BMW,B02,30.4412,Lafast Motors,Premium,7.04014179637262
+2026-02-01,BMW,B02,29.0882,Lafast Motors,Premium,6.416411854574685
+2026-02-08,BMW,B02,21.3088,Lafast Motors,Premium,5.336542952574219
+2026-02-15,BMW,B02,29.7647,Lafast Motors,Premium,7.241201966493321
+2026-02-22,BMW,B02,26.7206,Lafast Motors,Premium,6.2408896618200425
+2026-03-01,BMW,B02,30.7794,Lafast Motors,Premium,6.998500909163463
+2026-03-08,BMW,B02,29.0882,Lafast Motors,Premium,6.211689718323334
+2026-03-15,BMW,B02,30.1029,Lafast Motors,Premium,6.905806305976663
+2026-03-22,BMW,B02,30.7794,Lafast Motors,Premium,6.502033984880258
+2026-03-29,BMW,B02,30.7794,Lafast Motors,Premium,6.809125733687646
+2026-04-05,BMW,B02,26.0441,Lafast Motors,Premium,5.9422139932624445
+2026-04-12,BMW,B02,22.6618,Lafast Motors,Premium,4.892249530674946
+2026-04-19,BMW,B02,22.6618,Lafast Motors,Premium,5.41639598788315
+2026-04-26,BMW,B02,22.3235,Lafast Motors,Premium,5.415602982093224
+2026-05-03,BMW,B02,23.6765,Lafast Motors,Premium,5.741032432899039
+2026-05-10,BMW,B02,27.3971,Lafast Motors,Premium,6.60495124837149
+2026-05-17,BMW,B02,25.3676,Lafast Motors,Premium,6.34696170195731
+2026-05-24,BMW,B02,31.4559,Lafast Motors,Premium,7.104246842647298
+2026-05-31,BMW,B02,25.0294,Lafast Motors,Premium,5.828763904485158
+2026-06-07,BMW,B02,28.0735,Lafast Motors,Premium,6.434851412889232
+2026-06-14,BMW,B02,28.0735,Lafast Motors,Premium,6.802245551529854
+2026-06-21,BMW,B02,28.75,Lafast Motors,Premium,7.190284437648479
+2026-06-28,BMW,B02,28.0735,Lafast Motors,Premium,7.009194707232202
+2026-07-05,BMW,B02,27.7353,Lafast Motors,Premium,6.627831285223787
+2026-07-12,BMW,B02,24.3529,Lafast Motors,Premium,6.061602442074409
+2026-07-19,BMW,B02,31.4559,Lafast Motors,Premium,7.381032216796924
+2026-07-26,BMW,B02,24.3529,Lafast Motors,Premium,5.975177626888091
+2026-08-02,BMW,B02,30.7794,Lafast Motors,Premium,7.486433311434643
+2026-08-09,BMW,B02,26.3824,Lafast Motors,Premium,5.886727618580107
+2026-08-16,BMW,B02,31.4559,Lafast Motors,Premium,6.52685697306916
+2026-08-23,BMW,B02,26.0441,Lafast Motors,Premium,6.143558782644018
+2026-08-30,BMW,B02,28.4118,Lafast Motors,Premium,6.291369611487698
+2026-09-06,BMW,B02,26.3824,Lafast Motors,Premium,5.61582881071057
+2026-09-13,BMW,B02,33.8235,Lafast Motors,Premium,6.715835580317609
+2026-09-20,BMW,B02,28.75,Lafast Motors,Premium,5.669056083429576
+2026-09-27,BMW,B02,27.0588,Lafast Motors,Premium,6.08945002131177
+2026-10-04,BMW,B02,24.3529,Lafast Motors,Premium,5.402493280963858
+2026-10-11,BMW,B02,28.4118,Lafast Motors,Premium,6.391968183018734
+2026-10-18,BMW,B02,24.0147,Lafast Motors,Premium,5.701692009815154
+2026-10-25,BMW,B02,27.3971,Lafast Motors,Premium,6.081641133649109
+2026-11-01,BMW,B02,24.6912,Lafast Motors,Premium,6.008202294053264
+2026-11-08,BMW,B02,27.0588,Lafast Motors,Premium,6.54810663965352
+2026-11-15,BMW,B02,23.3382,Lafast Motors,Premium,5.73181016863235
+2025-11-30,BYD,B02,9.1324,Lafast Motors,Chinese-owned challengers,2.1860560531735085
+2025-12-07,BYD,B02,10.4853,Lafast Motors,Chinese-owned challengers,2.3276965543084795
+2025-12-14,BYD,B02,5.4118,Lafast Motors,Chinese-owned challengers,1.3359223339317066
+2025-12-21,BYD,B02,5.75,Lafast Motors,Chinese-owned challengers,1.507020356044698
+2025-12-28,BYD,B02,7.7794,Lafast Motors,Chinese-owned challengers,2.0597500679134497
+2026-01-04,BYD,B02,9.4706,Lafast Motors,Chinese-owned challengers,2.1729060145761325
+2026-01-11,BYD,B02,9.1324,Lafast Motors,Chinese-owned challengers,2.074568050098215
+2026-01-18,BYD,B02,5.75,Lafast Motors,Chinese-owned challengers,1.2654071574069672
+2026-01-25,BYD,B02,8.1176,Lafast Motors,Chinese-owned challengers,1.8773588112897777
+2026-02-01,BYD,B02,8.1176,Lafast Motors,Chinese-owned challengers,1.7906183562645834
+2026-02-08,BYD,B02,7.1029,Lafast Motors,Chinese-owned challengers,1.7788393029095686
+2026-02-15,BYD,B02,10.4853,Lafast Motors,Chinese-owned challengers,2.5508799006632827
+2026-02-22,BYD,B02,8.1176,Lafast Motors,Chinese-owned challengers,1.8959546536675964
+2026-03-01,BYD,B02,11.1618,Lafast Motors,Chinese-owned challengers,2.537926907213939
+2026-03-08,BYD,B02,9.8088,Lafast Motors,Chinese-owned challengers,2.094637073077396
+2026-03-15,BYD,B02,10.8235,Lafast Motors,Chinese-owned challengers,2.482983186096303
+2026-03-22,BYD,B02,13.5294,Lafast Motors,Chinese-owned challengers,2.8580355235982173
+2026-03-29,BYD,B02,13.8676,Lafast Motors,Chinese-owned challengers,3.0678386201318673
+2026-04-05,BYD,B02,12.8529,Lafast Motors,Chinese-owned challengers,2.9325137836977615
+2026-04-12,BYD,B02,12.8529,Lafast Motors,Chinese-owned challengers,2.7746954784179554
+2026-04-19,BYD,B02,11.5,Lafast Motors,Chinese-owned challengers,2.7486145787473295
+2026-04-26,BYD,B02,13.1912,Lafast Motors,Chinese-owned challengers,3.2001389592755687
+2026-05-03,BYD,B02,9.8088,Lafast Motors,Chinese-owned challengers,2.3784190622693426
+2026-05-10,BYD,B02,17.9265,Lafast Motors,Chinese-owned challengers,4.321758819507595
+2026-05-17,BYD,B02,14.5441,Lafast Motors,Chinese-owned challengers,3.638927044317844
+2026-05-24,BYD,B02,15.8971,Lafast Motors,Chinese-owned challengers,3.590325582235713
+2026-05-31,BYD,B02,17.5882,Lafast Motors,Chinese-owned challengers,4.0958818551329985
+2026-06-07,BYD,B02,10.8235,Lafast Motors,Chinese-owned challengers,2.4809024263952337
+2026-06-14,BYD,B02,11.1618,Lafast Motors,Chinese-owned challengers,2.704518652717542
+2026-06-21,BYD,B02,9.1324,Lafast Motors,Chinese-owned challengers,2.2839844729871643
+2026-06-28,BYD,B02,9.8088,Lafast Motors,Chinese-owned challengers,2.4489924321619756
+2026-07-05,BYD,B02,9.8088,Lafast Motors,Chinese-owned challengers,2.343982993171269
+2026-07-12,BYD,B02,9.4706,Lafast Motors,Chinese-owned challengers,2.357296752662307
+2026-07-19,BYD,B02,10.4853,Lafast Motors,Chinese-owned challengers,2.460344072265641
+2026-07-26,BYD,B02,12.5147,Lafast Motors,Chinese-owned challengers,3.070581140119509
+2026-08-02,BYD,B02,13.5294,Lafast Motors,Chinese-owned challengers,3.2907383134084442
+2026-08-09,BYD,B02,15.8971,Lafast Motors,Chinese-owned challengers,3.5471336051810987
+2026-08-16,BYD,B02,13.5294,Lafast Motors,Chinese-owned challengers,2.807246295017529
+2026-08-23,BYD,B02,16.5735,Lafast Motors,Chinese-owned challengers,3.909533118216818
+2026-08-30,BYD,B02,18.2647,Lafast Motors,Chinese-owned challengers,4.044445566382255
+2026-09-06,BYD,B02,17.25,Lafast Motors,Chinese-owned challengers,3.6718815189200877
+2026-09-13,BYD,B02,16.5735,Lafast Motors,Chinese-owned challengers,3.290756456025955
+2026-09-20,BYD,B02,16.2353,Lafast Motors,Chinese-owned challengers,3.2013504776105806
+2026-09-27,BYD,B02,12.5147,Lafast Motors,Chinese-owned challengers,2.8163717600821325
+2026-10-04,BYD,B02,13.8676,Lafast Motors,Chinese-owned challengers,3.076414547059874
+2026-10-11,BYD,B02,13.5294,Lafast Motors,Chinese-owned challengers,3.0437879449853114
+2026-10-18,BYD,B02,14.5441,Lafast Motors,Chinese-owned challengers,3.453134070379916
+2026-10-25,BYD,B02,17.9265,Lafast Motors,Chinese-owned challengers,3.9793459812301575
+2026-11-01,BYD,B02,14.8824,Lafast Motors,Chinese-owned challengers,3.621390204648551
+2026-11-08,BYD,B02,15.5588,Lafast Motors,Chinese-owned challengers,3.7651588978462156
+2026-11-15,BYD,B02,11.1618,Lafast Motors,Chinese-owned challengers,2.7413133292302128
+2025-11-30,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-07,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-14,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-21,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-28,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-04,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-11,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-18,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-25,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-01,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-08,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-15,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-22,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-01,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-08,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-15,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-22,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-29,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-05,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-12,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-19,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-26,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-03,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-10,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-17,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-24,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-31,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-07,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-14,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-21,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-28,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-05,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-12,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-19,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-26,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-02,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-09,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-16,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-23,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-30,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-06,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-13,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-20,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-27,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-04,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-11,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-18,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-25,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-01,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-08,Deepal,B06,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-15,Deepal,B06,0.9231,Lifestyle Motors,Chinese-owned challengers,0.22671131306889655
+2025-11-30,Ford,B01,24.0,ANSA Motors,Mainstream,5.744967946669463
+2025-12-07,Ford,B01,19.0,ANSA Motors,Mainstream,4.217927434776413
+2025-12-14,Ford,B01,20.0,ANSA Motors,Mainstream,4.937072079277528
+2025-12-21,Ford,B01,14.0,ANSA Motors,Mainstream,3.6692669538479605
+2025-12-28,Ford,B01,19.0,ANSA Motors,Mainstream,5.030625921067891
+2026-01-04,Ford,B01,19.0,ANSA Motors,Mainstream,4.35930292451867
+2026-01-11,Ford,B01,22.0,ANSA Motors,Mainstream,4.997645427506541
+2026-01-18,Ford,B01,29.0,ANSA Motors,Mainstream,6.382053489530791
+2026-01-25,Ford,B01,23.0,ANSA Motors,Mainstream,5.319214134678339
+2026-02-01,Ford,B01,24.0,ANSA Motors,Mainstream,5.294032786827388
+2026-02-08,Ford,B01,19.0,ANSA Motors,Mainstream,4.758330647380902
+2026-02-15,Ford,B01,21.0,ANSA Motors,Mainstream,5.108912278516488
+2026-02-22,Ford,B01,21.0,ANSA Motors,Mainstream,4.9047806897382875
+2026-03-01,Ford,B01,23.0,ANSA Motors,Mainstream,5.229651029934295
+2026-03-08,Ford,B01,23.0,ANSA Motors,Mainstream,4.911574573931583
+2026-03-15,Ford,B01,22.0,ANSA Motors,Mainstream,5.046946929747187
+2026-03-22,Ford,B01,19.0,ANSA Motors,Mainstream,4.013679464600509
+2026-03-29,Ford,B01,18.0,ANSA Motors,Mainstream,3.9820224957724197
+2026-04-05,Ford,B01,19.0,ANSA Motors,Mainstream,4.335034263882663
+2026-04-12,Ford,B01,25.0,ANSA Motors,Mainstream,5.397022225369286
+2026-04-19,Ford,B01,22.0,ANSA Motors,Mainstream,5.258219194125326
+2026-04-26,Ford,B01,24.0,ANSA Motors,Mainstream,5.822316015420404
+2026-05-03,Ford,B01,21.0,ANSA Motors,Mainstream,5.092039832360349
+2026-05-10,Ford,B01,21.0,ANSA Motors,Mainstream,5.062724748816528
+2026-05-17,Ford,B01,20.0,ANSA Motors,Mainstream,5.003990682569349
+2026-05-24,Ford,B01,21.0,ANSA Motors,Mainstream,4.742804488048132
+2026-05-31,Ford,B01,22.0,ANSA Motors,Mainstream,5.123287250140773
+2026-06-07,Ford,B01,24.0,ANSA Motors,Mainstream,5.501146415991649
+2026-06-14,Ford,B01,20.0,ANSA Motors,Mainstream,4.846026004260142
+2026-06-21,Ford,B01,25.0,ANSA Motors,Mainstream,6.252421250129112
+2026-06-28,Ford,B01,27.0,ANSA Motors,Mainstream,6.741170751608081
+2026-07-05,Ford,B01,24.0,ANSA Motors,Mainstream,5.735216523541152
+2026-07-12,Ford,B01,22.0,ANSA Motors,Mainstream,5.475949629228428
+2026-07-19,Ford,B01,21.0,ANSA Motors,Mainstream,4.927586766003687
+2026-07-26,Ford,B01,20.0,ANSA Motors,Mainstream,4.907159005201098
+2026-08-02,Ford,B01,17.0,ANSA Motors,Mainstream,4.134887824141762
+2026-08-09,Ford,B01,25.0,ANSA Motors,Mainstream,5.578271516787808
+2026-08-16,Ford,B01,22.0,ANSA Motors,Mainstream,4.564830553489855
+2026-08-23,Ford,B01,14.0,ANSA Motors,Mainstream,3.302468618881676
+2026-08-30,Ford,B01,25.0,ANSA Motors,Mainstream,5.535877356844426
+2026-09-06,Ford,B01,26.0,ANSA Motors,Mainstream,5.534430115473755
+2026-09-13,Ford,B01,23.0,ANSA Motors,Mainstream,4.566772165722205
+2026-09-20,Ford,B01,26.0,ANSA Motors,Mainstream,5.126798545014573
+2026-09-27,Ford,B01,17.0,ANSA Motors,Mainstream,3.825766492316736
+2026-10-04,Ford,B01,20.0,ANSA Motors,Mainstream,4.436837732642814
+2026-10-11,Ford,B01,24.0,ANSA Motors,Mainstream,5.399419832339015
+2026-10-18,Ford,B01,22.0,ANSA Motors,Mainstream,5.223351706077251
+2026-10-25,Ford,B01,24.0,ANSA Motors,Mainstream,5.3275487992370945
+2026-11-01,Ford,B01,17.0,ANSA Motors,Mainstream,4.136673754167699
+2026-11-08,Ford,B01,19.0,ANSA Motors,Mainstream,4.597913660377285
+2026-11-15,Ford,B01,19.0,ANSA Motors,Mainstream,4.6663578683880775
+2025-11-30,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2025-12-07,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2025-12-14,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2025-12-21,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2025-12-28,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-01-04,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-01-11,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-01-18,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-01-25,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-02-01,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-02-08,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-02-15,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-02-22,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-03-01,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-03-08,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-03-15,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-03-22,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-03-29,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-04-05,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-04-12,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-04-19,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-04-26,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-05-03,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-05-10,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-05-17,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-05-24,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-05-31,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-06-07,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-06-14,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-06-21,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-06-28,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-07-05,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-07-12,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-07-19,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-07-26,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-08-02,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-08-09,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-08-16,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-08-23,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-08-30,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-09-06,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-09-13,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-09-20,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-09-27,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-10-04,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-10-11,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-10-18,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-10-25,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-11-01,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-11-08,Foton,B02,0.0,Lafast Motors,Chinese-owned challengers,0.0
+2026-11-15,Foton,B02,0.6765,Lafast Motors,Chinese-owned challengers,0.16614689989287026
+2025-11-30,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-07,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-14,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-21,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-28,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-04,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-11,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-18,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-25,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-01,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-08,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-15,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-22,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-01,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-08,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-15,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-22,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-29,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-05,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-12,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-19,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-26,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-03,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-10,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-17,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-24,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-31,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-07,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-14,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-21,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-28,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-05,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-12,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-19,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-26,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-02,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-09,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-16,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-23,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-30,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-06,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-13,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-20,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-27,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-04,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-11,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-18,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-25,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-01,Haval,B05,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-08,Haval,B05,0.6154,Lifestyle Motors,Chinese-owned challengers,0.14892400350506216
+2026-11-15,Haval,B05,2.7692,Lifestyle Motors,Chinese-owned challengers,0.6801093794284351
+2025-11-30,Honda,B01,39.0,ANSA Motors,Mainstream,9.335572913337877
+2025-12-07,Honda,B01,40.0,ANSA Motors,Mainstream,8.879847231108236
+2025-12-14,Honda,B01,30.0,ANSA Motors,Mainstream,7.405608118916293
+2025-12-21,Honda,B01,39.0,ANSA Motors,Mainstream,10.221529371433604
+2025-12-28,Honda,B01,38.0,ANSA Motors,Mainstream,10.061251842135782
+2026-01-04,Honda,B01,45.0,ANSA Motors,Mainstream,10.32466482122843
+2026-01-11,Honda,B01,45.0,ANSA Motors,Mainstream,10.222456556263378
+2026-01-18,Honda,B01,46.0,ANSA Motors,Mainstream,10.123257259255737
+2026-01-25,Honda,B01,42.0,ANSA Motors,Mainstream,9.713347550282185
+2026-02-01,Honda,B01,40.0,ANSA Motors,Mainstream,8.823387978045647
+2026-02-08,Honda,B01,39.0,ANSA Motors,Mainstream,9.767099749887114
+2026-02-15,Honda,B01,36.0,ANSA Motors,Mainstream,8.758135334599695
+2026-02-22,Honda,B01,39.0,ANSA Motors,Mainstream,9.108878423799677
+2026-03-01,Honda,B01,46.0,ANSA Motors,Mainstream,10.45930205986859
+2026-03-08,Honda,B01,47.0,ANSA Motors,Mainstream,10.036695868468886
+2026-03-15,Honda,B01,35.0,ANSA Motors,Mainstream,8.029233751870525
+2026-03-22,Honda,B01,42.0,ANSA Motors,Mainstream,8.87234407964323
+2026-03-29,Honda,B01,41.0,ANSA Motors,Mainstream,9.070162351481622
+2026-04-05,Honda,B01,35.0,ANSA Motors,Mainstream,7.985589433468062
+2026-04-12,Honda,B01,43.0,ANSA Motors,Mainstream,9.282878227635171
+2026-04-19,Honda,B01,34.0,ANSA Motors,Mainstream,8.126338754557322
+2026-04-26,Honda,B01,45.0,ANSA Motors,Mainstream,10.916842528913259
+2026-05-03,Honda,B01,40.0,ANSA Motors,Mainstream,9.699123490210189
+2026-05-10,Honda,B01,38.0,ANSA Motors,Mainstream,9.161120974048956
+2026-05-17,Honda,B01,34.0,ANSA Motors,Mainstream,8.506784160367893
+2026-05-24,Honda,B01,43.0,ANSA Motors,Mainstream,9.711456808860461
+2026-05-31,Honda,B01,43.0,ANSA Motors,Mainstream,10.01369780709333
+2026-06-07,Honda,B01,44.0,ANSA Motors,Mainstream,10.08543509598469
+2026-06-14,Honda,B01,41.0,ANSA Motors,Mainstream,9.934353308733291
+2026-06-21,Honda,B01,38.0,ANSA Motors,Mainstream,9.503680300196251
+2026-06-28,Honda,B01,42.0,ANSA Motors,Mainstream,10.48626561361257
+2026-07-05,Honda,B01,44.0,ANSA Motors,Mainstream,10.514563626492112
+2026-07-12,Honda,B01,38.0,ANSA Motors,Mainstream,9.458458450485468
+2026-07-19,Honda,B01,39.0,ANSA Motors,Mainstream,9.15123256543542
+2026-07-26,Honda,B01,38.0,ANSA Motors,Mainstream,9.323602109882087
+2026-08-02,Honda,B01,37.0,ANSA Motors,Mainstream,8.999461734896775
+2026-08-09,Honda,B01,34.0,ANSA Motors,Mainstream,7.586449262831419
+2026-08-16,Honda,B01,39.0,ANSA Motors,Mainstream,8.092199617550197
+2026-08-23,Honda,B01,42.0,ANSA Motors,Mainstream,9.907405856645028
+2026-08-30,Honda,B01,46.0,ANSA Motors,Mainstream,10.186014336593743
+2026-09-06,Honda,B01,41.0,ANSA Motors,Mainstream,8.727370566708615
+2026-09-13,Honda,B01,49.0,ANSA Motors,Mainstream,9.729210266103827
+2026-09-20,Honda,B01,43.0,ANSA Motors,Mainstream,8.47893605521641
+2026-09-27,Honda,B01,47.0,ANSA Motors,Mainstream,10.577119125816859
+2026-10-04,Honda,B01,35.0,ANSA Motors,Mainstream,7.764466032124924
+2026-10-11,Honda,B01,35.0,ANSA Motors,Mainstream,7.874153922161064
+2026-10-18,Honda,B01,36.0,ANSA Motors,Mainstream,8.547302791762775
+2026-10-25,Honda,B01,40.0,ANSA Motors,Mainstream,8.879247998728491
+2026-11-01,Honda,B01,40.0,ANSA Motors,Mainstream,9.733350009806351
+2026-11-08,Honda,B01,42.0,ANSA Motors,Mainstream,10.163809143991895
+2026-11-15,Honda,B01,37.0,ANSA Motors,Mainstream,9.087117954229415
+2025-11-30,Hyundai,B01,22.0,Massy Motors,Mainstream,5.266220617780341
+2025-12-07,Hyundai,B01,19.0,Massy Motors,Mainstream,4.217927434776413
+2025-12-14,Hyundai,B01,17.0,Massy Motors,Mainstream,4.196511267385899
+2025-12-21,Hyundai,B01,14.0,Massy Motors,Mainstream,3.6692669538479605
+2025-12-28,Hyundai,B01,18.0,Massy Motors,Mainstream,4.765856135748528
+2026-01-04,Hyundai,B01,19.0,Massy Motors,Mainstream,4.35930292451867
+2026-01-11,Hyundai,B01,18.0,Massy Motors,Mainstream,4.088982622505351
+2026-01-18,Hyundai,B01,19.0,Massy Motors,Mainstream,4.181345389692588
+2026-01-25,Hyundai,B01,17.0,Massy Motors,Mainstream,3.9315930560665984
+2026-02-01,Hyundai,B01,22.0,Massy Motors,Mainstream,4.8528633879251055
+2026-02-08,Hyundai,B01,20.0,Massy Motors,Mainstream,5.008769102506212
+2026-02-15,Hyundai,B01,17.0,Massy Motors,Mainstream,4.1357861302276335
+2026-02-22,Hyundai,B01,24.0,Massy Motors,Mainstream,5.605463645415186
+2026-03-01,Hyundai,B01,19.0,Massy Motors,Mainstream,4.3201465029892
+2026-03-08,Hyundai,B01,22.0,Massy Motors,Mainstream,4.698027853325862
+2026-03-15,Hyundai,B01,20.0,Massy Motors,Mainstream,4.588133572497442
+2026-03-22,Hyundai,B01,22.0,Massy Motors,Mainstream,4.6474183274321685
+2026-03-29,Hyundai,B01,21.0,Massy Motors,Mainstream,4.64569291173449
+2026-04-05,Hyundai,B01,24.0,Massy Motors,Mainstream,5.4758327543781
+2026-04-12,Hyundai,B01,21.0,Massy Motors,Mainstream,4.5334986693102
+2026-04-19,Hyundai,B01,24.0,Massy Motors,Mainstream,5.736239120863992
+2026-04-26,Hyundai,B01,19.0,Massy Motors,Mainstream,4.6093335122078205
+2026-05-03,Hyundai,B01,18.0,Massy Motors,Mainstream,4.364605570594585
+2026-05-10,Hyundai,B01,16.0,Massy Motors,Mainstream,3.857314094336402
+2026-05-17,Hyundai,B01,20.0,Massy Motors,Mainstream,5.003990682569349
+2026-05-24,Hyundai,B01,24.0,Massy Motors,Mainstream,5.420347986340723
+2026-05-31,Hyundai,B01,23.0,Massy Motors,Mainstream,5.3561639433289905
+2026-06-07,Hyundai,B01,21.0,Massy Motors,Mainstream,4.813503113992693
+2026-06-14,Hyundai,B01,22.0,Massy Motors,Mainstream,5.330628604686156
+2026-06-21,Hyundai,B01,21.0,Massy Motors,Mainstream,5.252033850108455
+2026-06-28,Hyundai,B01,24.0,Massy Motors,Mainstream,5.992151779207183
+2026-07-05,Hyundai,B01,21.0,Massy Motors,Mainstream,5.018314458098509
+2026-07-12,Hyundai,B01,23.0,Massy Motors,Mainstream,5.724856430556994
+2026-07-19,Hyundai,B01,29.0,Massy Motors,Mainstream,6.804762676862235
+2026-07-26,Hyundai,B01,21.0,Massy Motors,Mainstream,5.152516955461153
+2026-08-02,Hyundai,B01,18.0,Massy Motors,Mainstream,4.378116519679512
+2026-08-09,Hyundai,B01,22.0,Massy Motors,Mainstream,4.908878934773271
+2026-08-16,Hyundai,B01,29.0,Massy Motors,Mainstream,6.017276638691172
+2026-08-23,Hyundai,B01,26.0,Massy Motors,Mainstream,6.1331560064945405
+2026-08-30,Hyundai,B01,26.0,Massy Motors,Mainstream,5.757312451118203
+2026-09-06,Hyundai,B01,25.0,Massy Motors,Mainstream,5.321567418724765
+2026-09-13,Hyundai,B01,27.0,Massy Motors,Mainstream,5.360993411934762
+2026-09-20,Hyundai,B01,30.0,Massy Motors,Mainstream,5.915536782709123
+2026-09-27,Hyundai,B01,26.0,Massy Motors,Mainstream,5.851172282366773
+2026-10-04,Hyundai,B01,17.0,Massy Motors,Mainstream,3.7713120727463916
+2026-10-11,Hyundai,B01,21.0,Massy Motors,Mainstream,4.724492353296638
+2026-10-18,Hyundai,B01,19.0,Massy Motors,Mainstream,4.511076473430354
+2026-10-25,Hyundai,B01,20.0,Massy Motors,Mainstream,4.439623999364246
+2026-11-01,Hyundai,B01,16.0,Massy Motors,Mainstream,3.8933400039225403
+2026-11-08,Hyundai,B01,23.0,Massy Motors,Mainstream,5.565895483614608
+2026-11-15,Hyundai,B01,20.0,Massy Motors,Mainstream,4.911955650934819
+2025-11-30,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2025-12-07,Isuzu,B04,5.2308,Southern Sales & Service,Mainstream,1.161217622412024
+2025-12-14,Isuzu,B04,6.4615,Southern Sales & Service,Mainstream,1.5950445620125875
+2025-12-21,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2025-12-28,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-01-04,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-01-11,Isuzu,B04,5.2308,Southern Sales & Service,Mainstream,1.1882583501000552
+2026-01-18,Isuzu,B04,4.3077,Southern Sales & Service,Mainstream,0.9479990281673031
+2026-01-25,Isuzu,B04,3.6923,Southern Sales & Service,Mainstream,0.8539188847596884
+2026-02-01,Isuzu,B04,5.2308,Southern Sales & Service,Mainstream,1.1538344458890293
+2026-02-08,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-02-15,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-02-22,Isuzu,B04,5.5385,Southern Sales & Service,Mainstream,1.293577516672167
+2026-03-01,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-03-08,Isuzu,B04,4.0,Southern Sales & Service,Mainstream,0.854186882422884
+2026-03-15,Isuzu,B04,8.3077,Southern Sales & Service,Mainstream,1.9058418640118504
+2026-03-22,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-03-29,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-04-05,Isuzu,B04,5.5385,Southern Sales & Service,Mainstream,1.2636624879217961
+2026-04-12,Isuzu,B04,4.9231,Southern Sales & Service,Mainstream,1.062803204708621
+2026-04-19,Isuzu,B04,6.4615,Southern Sales & Service,Mainstream,1.544362878310945
+2026-04-26,Isuzu,B04,4.9231,Southern Sales & Service,Mainstream,1.1943268323131746
+2026-05-03,Isuzu,B04,7.0769,Southern Sales & Service,Mainstream,1.7159931756967124
+2026-05-10,Isuzu,B04,4.6154,Southern Sales & Service,Mainstream,1.1126904669375144
+2026-05-17,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-05-24,Isuzu,B04,4.6154,Southern Sales & Service,Mainstream,1.0423780873398738
+2026-05-31,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-06-07,Isuzu,B04,4.3077,Southern Sales & Service,Mainstream,0.9873870173403011
+2026-06-14,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-06-21,Isuzu,B04,3.0769,Southern Sales & Service,Mainstream,0.7695229977808906
+2026-06-28,Isuzu,B04,4.3077,Southern Sales & Service,Mainstream,1.0755163424704492
+2026-07-05,Isuzu,B04,7.3846,Southern Sales & Service,Mainstream,1.764678330822583
+2026-07-12,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-07-19,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-07-26,Isuzu,B04,5.8462,Southern Sales & Service,Mainstream,1.434411648810333
+2026-08-02,Isuzu,B04,4.6154,Southern Sales & Service,Mainstream,1.1225977213849345
+2026-08-09,Isuzu,B04,5.5385,Southern Sales & Service,Mainstream,1.235810271829171
+2026-08-16,Isuzu,B04,5.8462,Southern Sales & Service,Mainstream,1.213041471900563
+2026-08-23,Isuzu,B04,0.0,Southern Sales & Service,Mainstream,0.0
+2026-08-30,Isuzu,B04,4.0,Southern Sales & Service,Mainstream,0.8857403770951081
+2026-09-06,Isuzu,B04,7.3846,Southern Sales & Service,Mainstream,1.571905870412596
+2026-09-13,Isuzu,B04,7.6923,Southern Sales & Service,Mainstream,1.5273470230602137
+2026-09-20,Isuzu,B04,10.7692,Southern Sales & Service,Mainstream,2.1235199573450365
+2026-09-27,Isuzu,B04,5.8462,Southern Sales & Service,Mainstream,1.3156585921989472
+2026-10-04,Isuzu,B04,7.3846,Southern Sales & Service,Mainstream,1.638213596023706
+2026-10-11,Isuzu,B04,9.5385,Southern Sales & Service,Mainstream,2.1459319196152373
+2026-10-18,Isuzu,B04,6.7692,Southern Sales & Service,Mainstream,1.6071778349444603
+2026-10-25,Isuzu,B04,6.4615,Southern Sales & Service,Mainstream,1.4343315235946037
+2026-11-01,Isuzu,B04,6.1538,Southern Sales & Service,Mainstream,1.497427232258658
+2026-11-08,Isuzu,B04,1.2308,Southern Sales & Service,Mainstream,0.2978480070101243
+2026-11-15,Isuzu,B04,4.6154,Southern Sales & Service,Mainstream,1.1335320055662281
+2025-11-30,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2025-12-07,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2025-12-14,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2025-12-21,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2025-12-28,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-01-04,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-01-11,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-01-18,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-01-25,Jaguar,B02,3.7206,ANSA Motors,Premium,0.8604638308471404
+2026-02-01,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-02-08,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-02-15,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-02-22,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-01,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-08,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-15,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-22,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-29,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-05,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-12,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-19,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-26,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-03,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-10,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-17,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-24,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-31,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-06-07,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-06-14,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-06-21,Jaguar,B02,3.0441,ANSA Motors,Premium,0.7613198211007212
+2026-06-28,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-07-05,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-07-12,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-07-19,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-07-26,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-02,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-09,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-16,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-23,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-30,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-06,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-13,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-20,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-27,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-04,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-11,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-18,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-25,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-11-01,Jaguar,B02,0.0,ANSA Motors,Premium,0.0
+2026-11-08,Jaguar,B02,0.6765,ANSA Motors,Premium,0.1637099258550123
+2026-11-15,Jaguar,B02,1.6912,ANSA Motors,Premium,0.41535496984304826
+2025-11-30,Jeep,B03,4.3077,Lifestyle Motors,Mainstream,1.0311499343278352
+2025-12-07,Jeep,B03,5.5385,Lifestyle Motors,Mainstream,1.2295258472373243
+2025-12-14,Jeep,B03,7.6923,Lifestyle Motors,Mainstream,1.8988719777713265
+2025-12-21,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2025-12-28,Jeep,B03,7.0769,Lifestyle Motors,Mainstream,1.8737492937265978
+2026-01-04,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-01-11,Jeep,B03,4.9231,Lifestyle Motors,Mainstream,1.1183594638253387
+2026-01-18,Jeep,B03,6.1538,Lifestyle Motors,Mainstream,1.3542717504784338
+2026-01-25,Jeep,B03,6.7692,Lifestyle Motors,Mainstream,1.5655141008897657
+2026-02-01,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-02-08,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-02-15,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-02-22,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-03-01,Jeep,B03,7.0769,Lifestyle Motors,Mainstream,1.6091181466844353
+2026-03-08,Jeep,B03,4.6154,Lifestyle Motors,Mainstream,0.9856035342836447
+2026-03-15,Jeep,B03,6.1538,Lifestyle Motors,Mainstream,1.4117228189217381
+2026-03-22,Jeep,B03,7.6923,Lifestyle Motors,Mainstream,1.6249698181866576
+2026-03-29,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-04-05,Jeep,B03,6.4615,Lifestyle Motors,Mainstream,1.4742538892672536
+2026-04-12,Jeep,B03,5.8462,Lifestyle Motors,Mainstream,1.2620828533581567
+2026-04-19,Jeep,B03,4.9231,Lifestyle Motors,Mainstream,1.1766699506635634
+2026-04-26,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-03,Jeep,B03,4.3077,Lifestyle Motors,Mainstream,1.0445228564694606
+2026-05-10,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-17,Jeep,B03,6.7692,Lifestyle Motors,Mainstream,1.693650686422422
+2026-05-24,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-31,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-06-07,Jeep,B03,5.8462,Lifestyle Motors,Mainstream,1.340033424048766
+2026-06-14,Jeep,B03,7.6923,Lifestyle Motors,Mainstream,1.8638542916285143
+2026-06-21,Jeep,B03,8.9231,Lifestyle Motors,Mainstream,2.2316392022810834
+2026-06-28,Jeep,B03,4.6154,Lifestyle Motors,Mainstream,1.1523407217397015
+2026-07-05,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-07-12,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-07-19,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-07-26,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-02,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-09,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-16,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-23,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-30,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-06,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-13,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-20,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-27,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-04,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-11,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-18,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-25,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-11-01,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-11-08,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-11-15,Jeep,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2025-11-30,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2025-12-07,KGM,B03,4.9231,Lifestyle Motors,Mainstream,1.092909397586724
+2025-12-14,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2025-12-21,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2025-12-28,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-01-04,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-01-11,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-01-18,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-01-25,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-02-01,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-02-08,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-02-15,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-02-22,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-03-01,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-03-08,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-03-15,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-03-22,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-03-29,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-04-05,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-04-12,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-04-19,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-04-26,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-03,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-10,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-17,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-24,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-05-31,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-06-07,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-06-14,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-06-21,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-06-28,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-07-05,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-07-12,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-07-19,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-07-26,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-02,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-09,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-16,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-23,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-08-30,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-06,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-13,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-20,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-09-27,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-04,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-11,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-18,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-10-25,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-11-01,KGM,B03,0.0,Lifestyle Motors,Mainstream,0.0
+2026-11-08,KGM,B03,0.3077,Lifestyle Motors,Mainstream,0.07446200175253108
+2026-11-15,KGM,B03,1.2308,Lifestyle Motors,Mainstream,0.3022817507585287
+2025-11-30,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-07,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-14,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-21,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-28,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-04,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-11,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-18,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-25,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-01,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-08,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-15,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-22,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-01,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-08,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-15,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-22,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-29,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-05,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-12,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-19,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-26,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-03,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-10,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-17,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-24,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-31,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-07,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-14,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-21,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-28,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-05,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-12,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-19,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-26,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-02,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-09,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-16,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-23,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-30,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-06,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-13,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-20,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-27,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-10-04,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-10-11,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-10-18,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-10-25,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-11-01,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-11-08,Kaiyi,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-11-15,Kaiyi,B06,0.3077,Southern Sales & Service,Chinese-owned challengers,0.07557043768963218
+2025-11-30,Kia,B01,33.0,Southern Sales & Service,Mainstream,7.899330926670512
+2025-12-07,Kia,B01,28.0,Southern Sales & Service,Mainstream,6.215893061775765
+2025-12-14,Kia,B01,23.0,Southern Sales & Service,Mainstream,5.677632891169157
+2025-12-21,Kia,B01,19.0,Southern Sales & Service,Mainstream,4.979719437365089
+2025-12-28,Kia,B01,24.0,Southern Sales & Service,Mainstream,6.354474847664704
+2026-01-04,Kia,B01,31.0,Southern Sales & Service,Mainstream,7.112546876846251
+2026-01-11,Kia,B01,27.0,Southern Sales & Service,Mainstream,6.133473933758027
+2026-01-18,Kia,B01,25.0,Southern Sales & Service,Mainstream,5.50177024959551
+2026-01-25,Kia,B01,26.0,Southern Sales & Service,Mainstream,6.0130246739842095
+2026-02-01,Kia,B01,30.0,Southern Sales & Service,Mainstream,6.6175409835342345
+2026-02-08,Kia,B01,28.0,Southern Sales & Service,Mainstream,7.012276743508697
+2026-02-15,Kia,B01,28.0,Southern Sales & Service,Mainstream,6.811883038021985
+2026-02-22,Kia,B01,22.0,Southern Sales & Service,Mainstream,5.138341674963921
+2026-03-01,Kia,B01,33.0,Southern Sales & Service,Mainstream,7.503412347297031
+2026-03-08,Kia,B01,32.0,Southern Sales & Service,Mainstream,6.833495059383072
+2026-03-15,Kia,B01,19.0,Southern Sales & Service,Mainstream,4.3587268938725705
+2026-03-22,Kia,B01,32.0,Southern Sales & Service,Mainstream,6.7598812035377
+2026-03-29,Kia,B01,29.0,Southern Sales & Service,Mainstream,6.415480687633343
+2026-04-05,Kia,B01,24.0,Southern Sales & Service,Mainstream,5.4758327543781
+2026-04-12,Kia,B01,34.0,Southern Sales & Service,Mainstream,7.3399502265022285
+2026-04-19,Kia,B01,27.0,Southern Sales & Service,Mainstream,6.453269010971991
+2026-04-26,Kia,B01,27.0,Southern Sales & Service,Mainstream,6.550105517347955
+2026-05-03,Kia,B01,32.0,Southern Sales & Service,Mainstream,7.759298792168151
+2026-05-10,Kia,B01,30.0,Southern Sales & Service,Mainstream,7.232463926880754
+2026-05-17,Kia,B01,21.0,Southern Sales & Service,Mainstream,5.2541902166978165
+2026-05-24,Kia,B01,38.0,Southern Sales & Service,Mainstream,8.582217645039478
+2026-05-31,Kia,B01,29.0,Southern Sales & Service,Mainstream,6.753424102458292
+2026-06-07,Kia,B01,24.0,Southern Sales & Service,Mainstream,5.501146415991649
+2026-06-14,Kia,B01,27.0,Southern Sales & Service,Mainstream,6.542135105751191
+2026-06-21,Kia,B01,21.0,Southern Sales & Service,Mainstream,5.252033850108455
+2026-06-28,Kia,B01,20.0,Southern Sales & Service,Mainstream,4.993459816005986
+2026-07-05,Kia,B01,28.0,Southern Sales & Service,Mainstream,6.691085944131344
+2026-07-12,Kia,B01,26.0,Southern Sales & Service,Mainstream,6.471576834542689
+2026-07-19,Kia,B01,29.0,Southern Sales & Service,Mainstream,6.804762676862235
+2026-07-26,Kia,B01,27.0,Southern Sales & Service,Mainstream,6.624664657021483
+2026-08-02,Kia,B01,27.0,Southern Sales & Service,Mainstream,6.567174779519268
+2026-08-09,Kia,B01,29.0,Southern Sales & Service,Mainstream,6.470794959473857
+2026-08-16,Kia,B01,30.0,Southern Sales & Service,Mainstream,6.224768936577074
+2026-08-23,Kia,B01,31.0,Southern Sales & Service,Mainstream,7.312609084666567
+2026-08-30,Kia,B01,30.0,Southern Sales & Service,Mainstream,6.643052828213311
+2026-09-06,Kia,B01,38.0,Southern Sales & Service,Mainstream,8.088782476461644
+2026-09-13,Kia,B01,39.0,Southern Sales & Service,Mainstream,7.743657150572434
+2026-09-20,Kia,B01,40.0,Southern Sales & Service,Mainstream,7.887382376945497
+2026-09-27,Kia,B01,31.0,Southern Sales & Service,Mainstream,6.976397721283459
+2026-10-04,Kia,B01,27.0,Southern Sales & Service,Mainstream,5.989730939067798
+2026-10-11,Kia,B01,31.0,Southern Sales & Service,Mainstream,6.9742506167712275
+2026-10-18,Kia,B01,31.0,Southern Sales & Service,Mainstream,7.360177404017945
+2026-10-25,Kia,B01,29.0,Southern Sales & Service,Mainstream,6.437454799078156
+2026-11-01,Kia,B01,30.0,Southern Sales & Service,Mainstream,7.300012507354763
+2026-11-08,Kia,B01,28.0,Southern Sales & Service,Mainstream,6.775872762661263
+2026-11-15,Kia,B01,30.0,Southern Sales & Service,Mainstream,7.367933476402228
+2025-11-30,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2025-12-07,Land Rover,B02,4.7353,ANSA Motors,Premium,1.0512185148366708
+2025-12-14,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2025-12-21,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2025-12-28,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-01-04,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-01-11,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-01-18,Land Rover,B02,5.75,ANSA Motors,Premium,1.2654071574069672
+2026-01-25,Land Rover,B02,7.4412,ANSA Motors,Premium,1.7209276616942808
+2026-02-01,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-02-08,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-02-15,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-02-22,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-01,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-08,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-15,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-22,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-03-29,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-05,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-12,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-19,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-04-26,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-03,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-10,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-17,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-05-24,Land Rover,B02,5.0735,ANSA Motors,Premium,1.1458389795291524
+2026-05-31,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-06-07,Land Rover,B02,4.3971,ANSA Motors,Premium,1.00787878773987
+2026-06-14,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-06-21,Land Rover,B02,3.7206,ANSA Motors,Premium,0.9305103401292151
+2026-06-28,Land Rover,B02,3.7206,ANSA Motors,Premium,0.9289333295715936
+2026-07-05,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-07-12,Land Rover,B02,3.7206,ANSA Motors,Premium,0.9260826450230587
+2026-07-19,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-07-26,Land Rover,B02,4.0588,ANSA Motors,Premium,0.9958588485155109
+2026-08-02,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-09,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-16,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-23,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-08-30,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-06,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-13,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-20,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-09-27,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-04,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-11,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-18,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-10-25,Land Rover,B02,6.0882,ANSA Motors,Premium,1.3514659416464698
+2026-11-01,Land Rover,B02,0.0,ANSA Motors,Premium,0.0
+2026-11-08,Land Rover,B02,1.0147,ANSA Motors,Premium,0.24555278900972796
+2026-11-15,Land Rover,B02,2.3676,ANSA Motors,Premium,0.5814773099576638
+2025-11-30,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2025-12-07,MG,B04,5.2308,Massy Motors,Chinese-owned challengers,1.161217622412024
+2025-12-14,MG,B04,5.5385,Massy Motors,Chinese-owned challengers,1.3671986855539295
+2025-12-21,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2025-12-28,MG,B04,4.9231,Massy Motors,Chinese-owned challengers,1.3034881301057544
+2026-01-04,MG,B04,8.3077,Massy Motors,Chinese-owned challengers,1.9060937318959874
+2026-01-11,MG,B04,6.7692,Massy Motors,Chinese-owned challengers,1.5377300649035124
+2026-01-18,MG,B04,5.2308,Massy Motors,Chinese-owned challengers,1.1511463928633678
+2026-01-25,MG,B04,4.3077,Massy Motors,Chinese-owned challengers,0.9962425533892991
+2026-02-01,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.2895822699312613
+2026-02-08,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-02-15,MG,B04,5.2308,Massy Motors,Chinese-owned challengers,1.2725570641173358
+2026-02-22,MG,B04,6.1538,Massy Motors,Chinese-owned challengers,1.4372875908814988
+2026-03-01,MG,B04,5.5385,Massy Motors,Chinese-owned challengers,1.2593227056213518
+2026-03-08,MG,B04,7.6923,Massy Motors,Chinese-owned challengers,1.6426654389153876
+2026-03-15,MG,B04,6.4615,Massy Motors,Chinese-owned challengers,1.4823112539346113
+2026-03-22,MG,B04,10.1538,Massy Motors,Chinese-owned challengers,2.144952555140034
+2026-03-29,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.2933166619324845
+2026-04-05,MG,B04,4.3077,Massy Motors,Chinese-owned challengers,0.9828435315014391
+2026-04-12,MG,B04,4.9231,Massy Motors,Chinese-owned challengers,1.062803204708621
+2026-04-19,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-04-26,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.418267662056282
+2026-05-03,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.4175753937116702
+2026-05-10,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-05-17,MG,B04,4.3077,Massy Motors,Chinese-owned challengers,1.0777845331651992
+2026-05-24,MG,B04,6.1538,Massy Motors,Chinese-owned challengers,1.3898223932643141
+2026-05-31,MG,B04,4.3077,Massy Motors,Chinese-owned challengers,1.0031629312468822
+2026-06-07,MG,B04,4.3077,Massy Motors,Chinese-owned challengers,0.9873870173403011
+2026-06-14,MG,B04,4.9231,Massy Motors,Chinese-owned challengers,1.1928735310786551
+2026-06-21,MG,B04,3.0769,Massy Motors,Chinese-owned challengers,0.7695229977808906
+2026-06-28,MG,B04,4.6154,Massy Motors,Chinese-owned challengers,1.1523407217397015
+2026-07-05,MG,B04,6.4615,Massy Motors,Chinese-owned challengers,1.5440875652858814
+2026-07-12,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.4551589419270563
+2026-07-19,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-07-26,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.434411648810333
+2026-08-02,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-08-09,MG,B04,4.0,Massy Motors,Chinese-owned challengers,0.8925234426860492
+2026-08-16,MG,B04,6.7692,Massy Motors,Chinese-owned challengers,1.4045568628492509
+2026-08-23,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.379063717121861
+2026-08-30,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-09-06,MG,B04,5.8462,Massy Motors,Chinese-owned challengers,1.2444378977339488
+2026-09-13,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-09-20,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-09-27,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-10-04,MG,B04,8.3077,Massy Motors,Chinese-owned challengers,1.8429958415738352
+2026-10-11,MG,B04,4.6154,Massy Motors,Chinese-owned challengers,1.0383534289240621
+2026-10-18,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-10-25,MG,B04,6.1538,Massy Motors,Chinese-owned challengers,1.3660279083643847
+2026-11-01,MG,B04,0.0,Massy Motors,Chinese-owned challengers,0.0
+2026-11-08,MG,B04,0.9231,Massy Motors,Chinese-owned challengers,0.22338600525759328
+2026-11-15,MG,B04,4.6154,Massy Motors,Chinese-owned challengers,1.1335320055662281
+2025-11-30,MINI,B02,4.0588,Lafast Motors,Premium,0.971569829247584
+2025-12-07,MINI,B02,5.75,Lafast Motors,Premium,1.276478039471809
+2025-12-14,MINI,B02,4.3971,Lafast Motors,Premium,1.085439981989561
+2025-12-21,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2025-12-28,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-01-04,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-01-11,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-01-18,MINI,B02,6.0882,Lafast Motors,Premium,1.3398351053434951
+2026-01-25,MINI,B02,4.0588,Lafast Motors,Premium,0.9386794056448888
+2026-02-01,MINI,B02,5.75,Lafast Motors,Premium,1.2683620218440617
+2026-02-08,MINI,B02,6.4265,Lafast Motors,Premium,1.6094427318628086
+2026-02-15,MINI,B02,5.4118,Lafast Motors,Premium,1.3165910223274064
+2026-02-22,MINI,B02,6.0882,Lafast Motors,Premium,1.4219659902506971
+2026-03-01,MINI,B02,4.3971,Lafast Motors,Premium,0.9997955888575689
+2026-03-08,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-03-15,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-03-22,MINI,B02,6.7647,Lafast Motors,Premium,1.4290177617991087
+2026-03-29,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-04-05,MINI,B02,7.1029,Lafast Motors,Premium,1.6205955196280084
+2026-04-12,MINI,B02,6.0882,Lafast Motors,Premium,1.3143260284997311
+2026-04-19,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-04-26,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-05-03,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-05-10,MINI,B02,6.0882,Lafast Motors,Premium,1.46775622932118
+2026-05-17,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-05-24,MINI,B02,6.4265,Lafast Motors,Premium,1.4514110972591105
+2026-05-31,MINI,B02,8.7941,Lafast Motors,Premium,2.0479409275664993
+2026-06-07,MINI,B02,5.0735,Lafast Motors,Premium,1.1629194308972348
+2026-06-14,MINI,B02,4.3971,Lafast Motors,Premium,1.0654230471666133
+2026-06-21,MINI,B02,3.0441,Lafast Motors,Premium,0.7613198211007212
+2026-06-28,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-07-05,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-07-12,MINI,B02,4.0588,Lafast Motors,Premium,1.0102629252323794
+2026-07-19,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-07-26,MINI,B02,7.1029,Lafast Motors,Premium,1.742752984902144
+2026-08-02,MINI,B02,5.75,Lafast Motors,Premium,1.3985649993420664
+2026-08-09,MINI,B02,6.4265,Lafast Motors,Premium,1.4339504761054738
+2026-08-16,MINI,B02,5.0735,Lafast Motors,Premium,1.0527121733241263
+2026-08-23,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-08-30,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-09-06,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-09-13,MINI,B02,7.7794,Lafast Motors,Premium,1.544641190696492
+2026-09-20,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-09-27,MINI,B02,4.3971,Lafast Motors,Premium,0.9895457554921129
+2026-10-04,MINI,B02,4.3971,Lafast Motors,Premium,0.9754609597101858
+2026-10-11,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-10-18,MINI,B02,6.0882,Lafast Motors,Premium,1.4454913571336143
+2026-10-25,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-11-01,MINI,B02,0.0,Lafast Motors,Premium,0.0
+2026-11-08,MINI,B02,1.0147,Lafast Motors,Premium,0.24555278900972796
+2026-11-15,MINI,B02,3.7206,Lafast Motors,Premium,0.9137711097434044
+2025-11-30,Mazda,B01,23.0,Southern Sales & Service,Mainstream,5.5055942822249015
+2025-12-07,Mazda,B01,21.0,Southern Sales & Service,Mainstream,4.661919796331824
+2025-12-14,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.924486495133034
+2025-12-21,Mazda,B01,18.0,Southern Sales & Service,Mainstream,4.717628940661664
+2025-12-28,Mazda,B01,22.0,Southern Sales & Service,Mainstream,5.824935277025979
+2026-01-04,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.506487904655162
+2026-01-11,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.451976830007135
+2026-01-18,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.281699439611689
+2026-01-25,Mazda,B01,22.0,Southern Sales & Service,Mainstream,5.087943954909716
+2026-02-01,Mazda,B01,22.0,Southern Sales & Service,Mainstream,4.8528633879251055
+2026-02-08,Mazda,B01,25.0,Southern Sales & Service,Mainstream,6.260961378132765
+2026-02-15,Mazda,B01,26.0,Southern Sales & Service,Mainstream,6.325319963877558
+2026-02-22,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.605463645415186
+2026-03-01,Mazda,B01,28.0,Southern Sales & Service,Mainstream,6.366531688615663
+2026-03-08,Mazda,B01,23.0,Southern Sales & Service,Mainstream,4.911574573931583
+2026-03-15,Mazda,B01,23.0,Southern Sales & Service,Mainstream,5.276353608372059
+2026-03-22,Mazda,B01,25.0,Southern Sales & Service,Mainstream,5.281157190263827
+2026-03-29,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.30936332769656
+2026-04-05,Mazda,B01,20.0,Southern Sales & Service,Mainstream,4.563193961981749
+2026-04-12,Mazda,B01,26.0,Southern Sales & Service,Mainstream,5.612903114384057
+2026-04-19,Mazda,B01,27.0,Southern Sales & Service,Mainstream,6.453269010971991
+2026-04-26,Mazda,B01,28.0,Southern Sales & Service,Mainstream,6.792702017990472
+2026-05-03,Mazda,B01,21.0,Southern Sales & Service,Mainstream,5.092039832360349
+2026-05-10,Mazda,B01,17.0,Southern Sales & Service,Mainstream,4.0983962252324275
+2026-05-17,Mazda,B01,8.0,Southern Sales & Service,Mainstream,2.0015962730277397
+2026-05-24,Mazda,B01,7.0,Southern Sales & Service,Mainstream,1.5809348293493775
+2026-05-31,Mazda,B01,13.0,Southern Sales & Service,Mainstream,3.027397011446821
+2026-06-07,Mazda,B01,19.0,Southern Sales & Service,Mainstream,4.355074245993389
+2026-06-14,Mazda,B01,21.0,Southern Sales & Service,Mainstream,5.0883273044731485
+2026-06-21,Mazda,B01,21.0,Southern Sales & Service,Mainstream,5.252033850108455
+2026-06-28,Mazda,B01,21.0,Southern Sales & Service,Mainstream,5.243132806806285
+2026-07-05,Mazda,B01,17.0,Southern Sales & Service,Mainstream,4.062445037508316
+2026-07-12,Mazda,B01,25.0,Southern Sales & Service,Mainstream,6.222670033214124
+2026-07-19,Mazda,B01,22.0,Southern Sales & Service,Mainstream,5.162233754861005
+2026-07-26,Mazda,B01,13.0,Southern Sales & Service,Mainstream,3.189653353380714
+2026-08-02,Mazda,B01,20.0,Southern Sales & Service,Mainstream,4.864573910755014
+2026-08-09,Mazda,B01,27.0,Southern Sales & Service,Mainstream,6.024533238130832
+2026-08-16,Mazda,B01,20.0,Southern Sales & Service,Mainstream,4.14984595771805
+2026-08-23,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.661374775225729
+2026-08-30,Mazda,B01,23.0,Southern Sales & Service,Mainstream,5.093007168296872
+2026-09-06,Mazda,B01,28.0,Southern Sales & Service,Mainstream,5.960155508971737
+2026-09-13,Mazda,B01,31.0,Southern Sales & Service,Mainstream,6.15521465814732
+2026-09-20,Mazda,B01,28.0,Southern Sales & Service,Mainstream,5.521167663861848
+2026-09-27,Mazda,B01,23.0,Southern Sales & Service,Mainstream,5.176037019016761
+2026-10-04,Mazda,B01,26.0,Southern Sales & Service,Mainstream,5.767889052435658
+2026-10-11,Mazda,B01,29.0,Southern Sales & Service,Mainstream,6.524298964076309
+2026-10-18,Mazda,B01,30.0,Southern Sales & Service,Mainstream,7.122752326468979
+2026-10-25,Mazda,B01,25.0,Southern Sales & Service,Mainstream,5.549529999205307
+2026-11-01,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.84001000588381
+2026-11-08,Mazda,B01,26.0,Southern Sales & Service,Mainstream,6.291881851042601
+2026-11-15,Mazda,B01,24.0,Southern Sales & Service,Mainstream,5.894346781121783
+2025-11-30,Mercedes-Benz,B04,17.2308,Sterling Service (Battoo Bros.),Premium,4.124599737311341
+2025-12-07,Mercedes-Benz,B04,22.4615,Sterling Service (Battoo Bros.),Premium,4.986367214538442
+2025-12-14,Mercedes-Benz,B04,18.4615,Sterling Service (Battoo Bros.),Premium,4.557287809579105
+2025-12-21,Mercedes-Benz,B04,19.6923,Sterling Service (Battoo Bros.),Premium,5.161164688232871
+2025-12-28,Mercedes-Benz,B04,11.3846,Sterling Service (Battoo Bros.),Premium,3.014298097946816
+2026-01-04,Mercedes-Benz,B04,18.1538,Sterling Service (Battoo Bros.),Premium,4.16515333848037
+2026-01-11,Mercedes-Benz,B04,16.6154,Sterling Service (Battoo Bros.),Premium,3.77444899255419
+2026-01-18,Mercedes-Benz,B04,18.1538,Sterling Service (Battoo Bros.),Premium,3.9951214702842788
+2026-01-25,Mercedes-Benz,B04,20.9231,Sterling Service (Battoo Bros.),Premium,4.838889098316885
+2026-02-01,Mercedes-Benz,B04,17.5385,Sterling Service (Battoo Bros.),Premium,3.868724751323839
+2026-02-08,Mercedes-Benz,B04,14.1538,Sterling Service (Battoo Bros.),Premium,3.5446558061526217
+2026-02-15,Mercedes-Benz,B04,10.7692,Sterling Service (Battoo Bros.),Premium,2.6199475290380843
+2026-02-22,Mercedes-Benz,B04,18.1538,Sterling Service (Battoo Bros.),Premium,4.240019413589092
+2026-03-01,Mercedes-Benz,B04,18.4615,Sterling Service (Battoo Bros.),Premium,4.197704456049217
+2026-03-08,Mercedes-Benz,B04,18.7692,Sterling Service (Battoo Bros.),Premium,4.008101108392898
+2026-03-15,Mercedes-Benz,B04,20.9231,Sterling Service (Battoo Bros.),Premium,4.799898877536062
+2026-03-22,Mercedes-Benz,B04,20.0,Sterling Service (Battoo Bros.),Premium,4.224925752211062
+2026-03-29,Mercedes-Benz,B04,19.6923,Sterling Service (Battoo Bros.),Premium,4.356398977416624
+2026-04-05,Mercedes-Benz,B04,25.2308,Sterling Service (Battoo Bros.),Premium,5.756651710798456
+2026-04-12,Mercedes-Benz,B04,19.6923,Sterling Service (Battoo Bros.),Premium,4.251191230745583
+2026-04-19,Mercedes-Benz,B04,15.0769,Sterling Service (Battoo Bros.),Premium,3.603529316723097
+2026-04-26,Mercedes-Benz,B04,14.1538,Sterling Service (Battoo Bros.),Premium,3.433662350794055
+2026-05-03,Mercedes-Benz,B04,16.9231,Sterling Service (Battoo Bros.),Premium,4.103480918429402
+2026-05-10,Mercedes-Benz,B04,20.0,Sterling Service (Battoo Bros.),Premium,4.821642617920503
+2026-05-17,Mercedes-Benz,B04,18.4615,Sterling Service (Battoo Bros.),Premium,4.619058699312703
+2026-05-24,Mercedes-Benz,B04,18.1538,Sterling Service (Battoo Bros.),Premium,4.099996386434676
+2026-05-31,Mercedes-Benz,B04,17.5385,Sterling Service (Battoo Bros.),Premium,4.084307883481543
+2026-06-07,Mercedes-Benz,B04,21.2308,Sterling Service (Battoo Bros.),Premium,4.866405805359813
+2026-06-14,Mercedes-Benz,B04,19.0769,Sterling Service (Battoo Bros.),Premium,4.622357674033514
+2026-06-21,Mercedes-Benz,B04,16.0,Sterling Service (Battoo Bros.),Premium,4.001549600082632
+2026-06-28,Mercedes-Benz,B04,16.9231,Sterling Service (Battoo Bros.),Premium,4.225240990612545
+2026-07-05,Mercedes-Benz,B04,12.6154,Sterling Service (Battoo Bros.),Premium,3.014668772128377
+2026-07-12,Mercedes-Benz,B04,16.3077,Sterling Service (Battoo Bros.),Premium,4.059097444025839
+2026-07-19,Mercedes-Benz,B04,13.8462,Sterling Service (Battoo Bros.),Premium,3.248969137116202
+2026-07-26,Mercedes-Benz,B04,15.6923,Sterling Service (Battoo Bros.),Premium,3.8502305628658595
+2026-08-02,Mercedes-Benz,B04,14.4615,Sterling Service (Battoo Bros.),Premium,3.517451780519181
+2026-08-09,Mercedes-Benz,B04,22.4615,Sterling Service (Battoo Bros.),Premium,5.011853826973174
+2026-08-16,Mercedes-Benz,B04,19.3846,Sterling Service (Battoo Bros.),Premium,4.022155197599065
+2026-08-23,Mercedes-Benz,B04,19.0769,Sterling Service (Battoo Bros.),Premium,4.5000616853959885
+2026-08-30,Mercedes-Benz,B04,18.4615,Sterling Service (Battoo Bros.),Premium,4.088023992935335
+2026-09-06,Mercedes-Benz,B04,20.0,Sterling Service (Battoo Bros.),Premium,4.257253934979812
+2026-09-13,Mercedes-Benz,B04,21.8462,Sterling Service (Battoo Bros.),Premium,4.337679047252193
+2026-09-20,Mercedes-Benz,B04,23.0769,Sterling Service (Battoo Bros.),Premium,4.550408359363338
+2026-09-27,Mercedes-Benz,B04,16.3077,Sterling Service (Battoo Bros.),Premium,3.6699677780443314
+2026-10-04,Mercedes-Benz,B04,20.6154,Sterling Service (Battoo Bros.),Premium,4.573359229676233
+2026-10-11,Mercedes-Benz,B04,15.0769,Sterling Service (Battoo Bros.),Premium,3.391938036258004
+2026-10-18,Mercedes-Benz,B04,12.6154,Sterling Service (Battoo Bros.),Premium,2.995212323311225
+2026-10-25,Mercedes-Benz,B04,18.1538,Sterling Service (Battoo Bros.),Premium,4.029802307982933
+2026-11-01,Mercedes-Benz,B04,20.0,Sterling Service (Battoo Bros.),Premium,4.8666750049031755
+2026-11-08,Mercedes-Benz,B04,16.6154,Sterling Service (Battoo Bros.),Premium,4.020851296454356
+2026-11-15,Mercedes-Benz,B04,14.4615,Sterling Service (Battoo Bros.),Premium,3.5517123322996937
+2025-11-30,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.3512313022238533
+2025-12-07,Mitsubishi,B01,18.0,ANSA Motors,Mainstream,3.9959312539987066
+2025-12-14,Mitsubishi,B01,9.0,ANSA Motors,Mainstream,2.2216824356748877
+2025-12-21,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,3.1450859604411088
+2025-12-28,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.7067769944710776
+2026-01-04,Mitsubishi,B01,15.0,ANSA Motors,Mainstream,3.4415549404094765
+2026-01-11,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,2.953154116253865
+2026-01-18,Mitsubishi,B01,9.0,ANSA Motors,Mainstream,1.9806372898543836
+2026-01-25,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,3.0065123369921047
+2026-02-01,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,2.867601092864835
+2026-02-08,Mitsubishi,B01,10.0,ANSA Motors,Mainstream,2.504384551253106
+2026-02-15,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.919378444866565
+2026-02-22,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,3.0362928079332256
+2026-03-01,Mitsubishi,B01,16.0,ANSA Motors,Mainstream,3.638018107780379
+2026-03-08,Mitsubishi,B01,15.0,ANSA Motors,Mainstream,3.203200809085815
+2026-03-15,Mitsubishi,B01,16.0,ANSA Motors,Mainstream,3.670506857997954
+2026-03-22,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,2.9574480265477434
+2026-03-29,Mitsubishi,B01,15.0,ANSA Motors,Mainstream,3.31835207981035
+2026-04-05,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,2.966076075288137
+2026-04-12,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,2.8064515571920285
+2026-04-19,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.868119560431996
+2026-04-26,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.396351008995236
+2026-05-03,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.3946932215735663
+2026-05-10,Mitsubishi,B01,8.0,ANSA Motors,Mainstream,1.928657047168201
+2026-05-17,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,3.252593943670077
+2026-05-24,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.7101739931703617
+2026-05-31,Mitsubishi,B01,11.0,ANSA Motors,Mainstream,2.5616436250703867
+2026-06-07,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.2090020759951288
+2026-06-14,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.907615602556085
+2026-06-21,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,3.001162200061974
+2026-06-28,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.9960758896035915
+2026-07-05,Mitsubishi,B01,10.0,ANSA Motors,Mainstream,2.38967355147548
+2026-07-12,Mitsubishi,B01,11.0,ANSA Motors,Mainstream,2.737974814614214
+2026-07-19,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,3.05041085514514
+2026-07-26,Mitsubishi,B01,8.0,ANSA Motors,Mainstream,1.9628636020804393
+2026-08-02,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,3.161973041990759
+2026-08-09,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.677570328058148
+2026-08-16,Mitsubishi,B01,18.0,ANSA Motors,Mainstream,3.7348613619462445
+2026-08-23,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.302468618881676
+2026-08-30,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.6572211312853242
+2026-09-06,Mitsubishi,B01,16.0,ANSA Motors,Mainstream,3.4058031479838498
+2026-09-13,Mitsubishi,B01,21.0,ANSA Motors,Mainstream,4.169661542615926
+2026-09-20,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,2.760583831930924
+2026-09-27,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.7005410534000487
+2026-10-04,Mitsubishi,B01,12.0,ANSA Motors,Mainstream,2.662102639585688
+2026-10-11,Mitsubishi,B01,10.0,ANSA Motors,Mainstream,2.2497582634745896
+2026-10-18,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.323951085685523
+2026-10-25,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,2.88575559958676
+2026-11-01,Mitsubishi,B01,14.0,ANSA Motors,Mainstream,3.406672503432223
+2026-11-08,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,3.1459409255213004
+2026-11-15,Mitsubishi,B01,13.0,ANSA Motors,Mainstream,3.1927711731076323
+2025-11-30,Nissan,B01,72.0,Massy Motors,Mainstream,17.23490384000839
+2025-12-07,Nissan,B01,75.0,Massy Motors,Mainstream,16.649713558327942
+2025-12-14,Nissan,B01,68.0,Massy Motors,Mainstream,16.786045069543597
+2025-12-21,Nissan,B01,75.0,Massy Motors,Mainstream,19.65678725275693
+2025-12-28,Nissan,B01,64.0,Massy Motors,Mainstream,16.94526626043921
+2026-01-04,Nissan,B01,78.0,Massy Motors,Mainstream,17.896085690129276
+2026-01-11,Nissan,B01,78.0,Massy Motors,Mainstream,17.71892469752319
+2026-01-18,Nissan,B01,74.0,Massy Motors,Mainstream,16.285239938802707
+2026-01-25,Nissan,B01,69.0,Massy Motors,Mainstream,15.957642404035017
+2026-02-01,Nissan,B01,88.0,Massy Motors,Mainstream,19.411453551700422
+2026-02-08,Nissan,B01,73.0,Massy Motors,Mainstream,18.282007224147677
+2026-02-15,Nissan,B01,79.0,Massy Motors,Mainstream,19.219241428704887
+2026-02-22,Nissan,B01,83.0,Massy Motors,Mainstream,19.385561773727517
+2026-03-01,Nissan,B01,75.0,Massy Motors,Mainstream,17.053209880220525
+2026-03-08,Nissan,B01,89.0,Massy Motors,Mainstream,19.00565813390917
+2026-03-15,Nissan,B01,74.0,Massy Motors,Mainstream,16.976094218240537
+2026-03-22,Nissan,B01,83.0,Massy Motors,Mainstream,17.533441871675908
+2026-03-29,Nissan,B01,83.0,Massy Motors,Mainstream,18.361548174950602
+2026-04-05,Nissan,B01,73.0,Massy Motors,Mainstream,16.655657961233388
+2026-04-12,Nissan,B01,90.0,Massy Motors,Mainstream,19.42928001132943
+2026-04-19,Nissan,B01,76.0,Massy Motors,Mainstream,18.164757216069308
+2026-04-26,Nissan,B01,73.0,Massy Motors,Mainstream,17.70954454690373
+2026-05-03,Nissan,B01,69.0,Massy Motors,Mainstream,16.730988020612575
+2026-05-10,Nissan,B01,85.0,Massy Motors,Mainstream,20.491981126162138
+2026-05-17,Nissan,B01,90.0,Massy Motors,Mainstream,22.51795807156207
+2026-05-24,Nissan,B01,77.0,Massy Motors,Mainstream,17.390283122843154
+2026-05-31,Nissan,B01,85.0,Massy Motors,Mainstream,19.794518920998442
+2026-06-07,Nissan,B01,67.0,Massy Motors,Mainstream,15.357367077976688
+2026-06-14,Nissan,B01,70.0,Massy Motors,Mainstream,16.961091014910497
+2026-06-21,Nissan,B01,56.0,Massy Motors,Mainstream,14.005423600289213
+2026-06-28,Nissan,B01,57.0,Massy Motors,Mainstream,14.231360475617059
+2026-07-05,Nissan,B01,71.0,Massy Motors,Mainstream,16.96668221547591
+2026-07-12,Nissan,B01,67.0,Massy Motors,Mainstream,16.676755689013852
+2026-07-19,Nissan,B01,79.0,Massy Motors,Mainstream,18.537112119728157
+2026-07-26,Nissan,B01,75.0,Massy Motors,Mainstream,18.40184626950412
+2026-08-02,Nissan,B01,75.0,Massy Motors,Mainstream,18.2421521653313
+2026-08-09,Nissan,B01,82.0,Massy Motors,Mainstream,18.29673057506401
+2026-08-16,Nissan,B01,81.0,Massy Motors,Mainstream,16.8068761287581
+2026-08-23,Nissan,B01,75.0,Massy Motors,Mainstream,17.691796172580407
+2026-08-30,Nissan,B01,77.0,Massy Motors,Mainstream,17.050502259080833
+2026-09-06,Nissan,B01,72.0,Massy Motors,Mainstream,15.326114165927324
+2026-09-13,Nissan,B01,84.0,Massy Motors,Mainstream,16.678646170463704
+2026-09-20,Nissan,B01,97.0,Massy Motors,Mainstream,19.12690226409283
+2026-09-27,Nissan,B01,85.0,Massy Motors,Mainstream,19.12883246158368
+2026-10-04,Nissan,B01,100.0,Massy Motors,Mainstream,22.184188663214066
+2026-10-11,Nissan,B01,95.0,Massy Motors,Mainstream,21.3727035030086
+2026-10-18,Nissan,B01,81.0,Massy Motors,Mainstream,19.231431281466243
+2026-10-25,Nissan,B01,89.0,Massy Motors,Mainstream,19.756326797170892
+2026-11-01,Nissan,B01,82.0,Massy Motors,Mainstream,19.95336752010302
+2026-11-08,Nissan,B01,73.0,Massy Motors,Mainstream,17.66566827408115
+2026-11-15,Nissan,B01,72.0,Massy Motors,Mainstream,17.68304034336535
+2025-11-30,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-07,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-14,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-21,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-12-28,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-04,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-11,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-18,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-01-25,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-01,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-08,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-15,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-02-22,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-01,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-08,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-15,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-22,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-03-29,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-05,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-12,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-19,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-04-26,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-03,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-10,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-17,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-24,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-05-31,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-07,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-14,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-21,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-06-28,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-05,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-12,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-19,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-07-26,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-02,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-09,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-16,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-23,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-08-30,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-06,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-13,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-20,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-09-27,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-04,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-11,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-18,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-10-25,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-01,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-08,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2026-11-15,ORA,B03,0.0,Lifestyle Motors,Chinese-owned challengers,0.0
+2025-11-30,Porsche,B03,9.2308,Lifestyle Motors,Premium,2.2096104217548533
+2025-12-07,Porsche,B03,12.6154,Lifestyle Motors,Premium,2.800570618983071
+2025-12-14,Porsche,B03,11.0769,Lifestyle Motors,Premium,2.734372685747463
+2025-12-21,Porsche,B03,11.6923,Lifestyle Motors,Premium,3.064440714605465
+2025-12-28,Porsche,B03,8.3077,Lifestyle Motors,Premium,2.1996279454976695
+2026-01-04,Porsche,B03,0.0,Lifestyle Motors,Premium,0.0
+2026-01-11,Porsche,B03,9.5385,Lifestyle Motors,Premium,2.166820041375961
+2026-01-18,Porsche,B03,11.3846,Lifestyle Motors,Premium,2.5054181433418017
+2026-01-25,Porsche,B03,11.3846,Lifestyle Motors,Premium,2.6329184885938703
+2026-02-01,Porsche,B03,9.2308,Lifestyle Motors,Premium,2.036173243693594
+2026-02-08,Porsche,B03,6.4615,Lifestyle Motors,Premium,1.6182080777921946
+2026-02-15,Porsche,B03,7.0769,Lifestyle Motors,Premium,1.7216791097063495
+2026-02-22,Porsche,B03,7.6923,Lifestyle Motors,Premium,1.796621166651135
+2026-03-01,Porsche,B03,8.9231,Lifestyle Motors,Premium,2.0288999610959437
+2026-03-08,Porsche,B03,12.0,Lifestyle Motors,Premium,2.562560647268652
+2026-03-15,Porsche,B03,8.0,Lifestyle Motors,Premium,1.835253428998977
+2026-03-22,Porsche,B03,10.7692,Lifestyle Motors,Premium,2.2749535205355684
+2026-03-29,Porsche,B03,12.0,Lifestyle Motors,Premium,2.65468166384828
+2026-04-05,Porsche,B03,11.0769,Lifestyle Motors,Premium,2.5273021598737824
+2026-04-12,Porsche,B03,8.9231,Lifestyle Motors,Premium,1.9263267607677068
+2026-04-19,Porsche,B03,9.8462,Lifestyle Motors,Premium,2.353339901327127
+2026-04-26,Porsche,B03,10.7692,Lifestyle Motors,Premium,2.6125702347193926
+2026-05-03,Porsche,B03,7.6923,Lifestyle Motors,Premium,1.865214190593596
+2026-05-10,Porsche,B03,9.2308,Lifestyle Motors,Premium,2.2253809338750288
+2026-05-17,Porsche,B03,12.3077,Lifestyle Motors,Premium,3.079380806192939
+2026-05-24,Porsche,B03,9.8462,Lifestyle Motors,Premium,2.2237429309628345
+2026-05-31,Porsche,B03,10.7692,Lifestyle Motors,Premium,2.5078956842825466
+2026-06-07,Porsche,B03,9.5385,Lifestyle Motors,Premium,2.1863618787056813
+2026-06-14,Porsche,B03,10.1538,Lifestyle Motors,Premium,2.4602789421028315
+2026-06-21,Porsche,B03,13.2308,Lifestyle Motors,Premium,3.3089814030483304
+2026-06-28,Porsche,B03,11.0769,Lifestyle Motors,Premium,2.7656027517958353
+2026-07-05,Porsche,B03,7.6923,Lifestyle Motors,Premium,1.8382085860014836
+2026-07-12,Porsche,B03,8.6154,Lifestyle Motors,Premium,2.1444316561661183
+2026-07-19,Porsche,B03,7.3846,Lifestyle Motors,Premium,1.7327741539157537
+2026-07-26,Porsche,B03,9.5385,Lifestyle Motors,Premium,2.340346808555534
+2026-08-02,Porsche,B03,10.7692,Lifestyle Motors,Premium,2.6193784679851446
+2026-08-09,Porsche,B03,7.3846,Lifestyle Motors,Premium,1.64773215371485
+2026-08-16,Porsche,B03,11.6923,Lifestyle Motors,Premium,2.4260621945713376
+2026-08-23,Porsche,B03,9.5385,Lifestyle Motors,Premium,2.250042637228776
+2026-08-30,Porsche,B03,8.3077,Lifestyle Motors,Premium,1.8396163326982578
+2026-09-06,Porsche,B03,9.2308,Lifestyle Motors,Premium,1.9648929811505824
+2026-09-13,Porsche,B03,13.8462,Lifestyle Motors,Premium,2.749236554827078
+2026-09-20,Porsche,B03,13.2308,Lifestyle Motors,Premium,2.608909468822262
+2026-09-27,Porsche,B03,8.9231,Lifestyle Motors,Premium,2.008099822799498
+2026-10-04,Porsche,B03,8.3077,Lifestyle Motors,Premium,1.8429958415738352
+2026-10-11,Porsche,B03,13.2308,Lifestyle Motors,Premium,2.9766101632379596
+2026-10-18,Porsche,B03,12.3077,Lifestyle Motors,Premium,2.922156626949408
+2026-10-25,Porsche,B03,8.6154,Lifestyle Motors,Premium,1.912456830206136
+2026-11-01,Porsche,B03,9.5385,Lifestyle Motors,Premium,2.321038976713447
+2026-11-08,Porsche,B03,7.6923,Lifestyle Motors,Premium,1.8615016447221153
+2026-11-15,Porsche,B03,8.6154,Lifestyle Motors,Premium,2.115923135753192
+2025-11-30,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2025-12-07,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2025-12-14,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2025-12-21,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2025-12-28,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-01-04,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-01-11,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-01-18,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-01-25,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-02-01,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-02-08,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-02-15,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-02-22,Proton,B02,5.0735,ANSA Motors,Mainstream,1.1849716585422478
+2026-03-01,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-03-08,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-03-15,Proton,B02,5.75,ANSA Motors,Mainstream,1.3190884020930147
+2026-03-22,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-03-29,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-04-05,Proton,B02,4.0588,ANSA Motors,Mainstream,0.9260545826445763
+2026-04-12,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-04-19,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-04-26,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-05-03,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-05-10,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-05-17,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-05-24,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-05-31,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-06-07,Proton,B02,4.0588,ANSA Motors,Mainstream,0.9303355447177878
+2026-06-14,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-06-21,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-06-28,Proton,B02,3.3824,ANSA Motors,Mainstream,0.8444939240829323
+2026-07-05,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-07-12,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-07-19,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-07-26,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-08-02,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-08-09,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-08-16,Proton,B02,8.1176,ANSA Motors,Mainstream,1.6843394773186018
+2026-08-23,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-08-30,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-09-06,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-09-13,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-09-20,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-09-27,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-10-04,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-10-11,Proton,B02,4.3971,ANSA Motors,Mainstream,0.9892412060324117
+2026-10-18,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-10-25,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-11-01,Proton,B02,0.0,ANSA Motors,Mainstream,0.0
+2026-11-08,Proton,B02,0.6765,ANSA Motors,Mainstream,0.1637099258550123
+2026-11-15,Proton,B02,2.3676,ANSA Motors,Mainstream,0.5814773099576638
+2025-11-30,Subaru,B04,11.3846,Massy Motors,Mainstream,2.725173420235549
+2025-12-07,Subaru,B04,11.6923,Massy Motors,Mainstream,2.595645944507171
+2025-12-14,Subaru,B04,9.5385,Massy Motors,Mainstream,2.3546131014094356
+2025-12-21,Subaru,B04,8.3077,Massy Motors,Mainstream,2.17736921946305
+2025-12-28,Subaru,B04,8.6154,Massy Motors,Mainstream,2.281097608440437
+2026-01-04,Subaru,B04,12.9231,Massy Motors,Mainstream,2.96503724336038
+2026-01-11,Subaru,B04,13.8462,Massy Motors,Mainstream,3.145381732651866
+2026-01-18,Subaru,B04,8.0,Massy Motors,Mainstream,1.7605664798705631
+2026-01-25,Subaru,B04,11.3846,Massy Motors,Mainstream,2.6329184885938703
+2026-02-01,Subaru,B04,13.5385,Massy Motors,Mainstream,2.986385953519275
+2026-02-08,Subaru,B04,13.2308,Massy Motors,Mainstream,3.3135011120719597
+2026-02-15,Subaru,B04,9.5385,Massy Motors,Mainstream,2.320540941363311
+2026-02-22,Subaru,B04,12.6154,Massy Motors,Mainstream,2.946465253015447
+2026-03-01,Subaru,B04,11.6923,Massy Motors,Mainstream,2.6585499451000327
+2026-03-08,Subaru,B04,14.1538,Massy Motors,Mainstream,3.022497574109254
+2026-03-15,Subaru,B04,13.2308,Massy Motors,Mainstream,3.035233883549958
+2026-03-22,Subaru,B04,17.5385,Massy Motors,Mainstream,3.7049430152576854
+2026-03-29,Subaru,B04,12.3077,Massy Motors,Mainstream,2.7227521261787895
+2026-04-05,Subaru,B04,10.7692,Massy Motors,Mainstream,2.4570974207686933
+2026-04-12,Subaru,B04,14.1538,Massy Motors,Mainstream,3.055534926937272
+2026-04-19,Subaru,B04,11.0769,Massy Motors,Mainstream,2.647489463245765
+2026-04-26,Subaru,B04,12.0,Massy Motors,Mainstream,2.911158007710202
+2026-05-03,Subaru,B04,11.3846,Massy Motors,Mainstream,2.7605160321661733
+2026-05-10,Subaru,B04,12.6154,Massy Motors,Mainstream,3.0413475141057154
+2026-05-17,Subaru,B04,9.5385,Massy Motors,Mainstream,2.3865282562843873
+2026-05-24,Subaru,B04,12.9231,Massy Motors,Mainstream,2.9186541275949915
+2026-05-31,Subaru,B04,12.3077,Massy Motors,Mainstream,2.866176476752618
+2026-06-07,Subaru,B04,13.2308,Massy Motors,Mainstream,3.0326903333625963
+2026-06-14,Subaru,B04,9.5385,Massy Motors,Mainstream,2.3111909520817684
+2026-06-21,Subaru,B04,9.8462,Massy Motors,Mainstream,2.4625036045208506
+2026-06-28,Subaru,B04,9.8462,Massy Motors,Mainstream,2.458330202017907
+2026-07-05,Subaru,B04,12.6154,Massy Motors,Mainstream,3.014668772128377
+2026-07-12,Subaru,B04,12.9231,Massy Motors,Mainstream,3.2166474842491777
+2026-07-19,Subaru,B04,12.0,Massy Motors,Mainstream,2.8157638662878215
+2026-07-26,Subaru,B04,14.1538,Massy Motors,Mainstream,3.4727473563907654
+2026-08-02,Subaru,B04,11.0769,Massy Motors,Mainstream,2.6942199376021105
+2026-08-09,Subaru,B04,10.1538,Massy Motors,Mainstream,2.2656261330864016
+2026-08-16,Subaru,B04,10.7692,Massy Motors,Mainstream,2.234526054392861
+2026-08-23,Subaru,B04,12.3077,Massy Motors,Mainstream,2.9032709300435715
+2026-08-30,Subaru,B04,13.5385,Massy Motors,Mainstream,2.9978990238255308
+2026-09-06,Subaru,B04,14.7692,Massy Motors,Mainstream,3.143811740825192
+2026-09-13,Subaru,B04,13.5385,Massy Motors,Mainstream,2.6881410854621772
+2026-09-20,Subaru,B04,14.7692,Massy Motors,Mainstream,2.912258195039586
+2026-09-27,Subaru,B04,9.8462,Massy Motors,Mainstream,2.215838943332297
+2026-10-04,Subaru,B04,9.8462,Massy Motors,Mainstream,2.1842995841573836
+2026-10-11,Subaru,B04,13.5385,Massy Motors,Mainstream,3.0458352250050735
+2026-10-18,Subaru,B04,8.3077,Massy Motors,Mainstream,1.9724563167535447
+2026-10-25,Subaru,B04,12.9231,Massy Motors,Mainstream,2.868685245309204
+2026-11-01,Subaru,B04,11.3846,Massy Motors,Mainstream,2.7702574130410347
+2026-11-08,Subaru,B04,12.3077,Massy Motors,Mainstream,2.9784074714645006
+2026-11-15,Subaru,B04,9.5385,Massy Motors,Mainstream,2.3426344488220887
+2025-11-30,Suzuki,B03,12.0,Lifestyle Motors,Mainstream,2.8724839733347314
+2025-12-07,Suzuki,B03,8.0,Lifestyle Motors,Mainstream,1.7759694462216473
+2025-12-14,Suzuki,B03,8.6154,Lifestyle Motors,Mainstream,2.126742539590381
+2025-12-21,Suzuki,B03,12.9231,Lifestyle Motors,Mainstream,3.387021697948041
+2025-12-28,Suzuki,B03,15.0769,Lifestyle Motors,Mainstream,3.9919075762814993
+2026-01-04,Suzuki,B03,16.9231,Lifestyle Motors,Mainstream,3.8827852274695744
+2026-01-11,Suzuki,B03,11.6923,Lifestyle Motors,Mainstream,2.656089528728851
+2026-01-18,Suzuki,B03,14.4615,Lifestyle Motors,Mainstream,3.182554018581018
+2026-01-25,Suzuki,B03,10.4615,Lifestyle Motors,Mainstream,2.4194329856494536
+2026-02-01,Suzuki,B03,14.1538,Lifestyle Motors,Mainstream,3.1221117190915617
+2026-02-08,Suzuki,B03,12.0,Lifestyle Motors,Mainstream,3.0052614615037276
+2026-02-15,Suzuki,B03,14.4615,Lifestyle Motors,Mainstream,3.5182159483698188
+2026-02-22,Suzuki,B03,10.1538,Lifestyle Motors,Mainstream,2.3715315317840298
+2026-03-01,Suzuki,B03,13.5385,Lifestyle Motors,Mainstream,3.0783317595115416
+2026-03-08,Suzuki,B03,14.4615,Lifestyle Motors,Mainstream,3.088205900039634
+2026-03-15,Suzuki,B03,15.3846,Lifestyle Motors,Mainstream,3.5293299879722078
+2026-03-22,Suzuki,B03,12.6154,Lifestyle Motors,Mainstream,2.6649564167221715
+2026-03-29,Suzuki,B03,14.7692,Lifestyle Motors,Mainstream,3.267293702475668
+2026-04-05,Suzuki,B03,15.6923,Lifestyle Motors,Mainstream,3.5803504304803107
+2026-04-12,Suzuki,B03,12.3077,Lifestyle Motors,Mainstream,2.656997217727102
+2026-04-19,Suzuki,B03,13.5385,Lifestyle Motors,Mainstream,3.235836389075715
+2026-04-26,Suzuki,B03,12.3077,Lifestyle Motors,Mainstream,2.9858049509579048
+2026-05-03,Suzuki,B03,12.9231,Lifestyle Motors,Mainstream,3.133568569408382
+2026-05-10,Suzuki,B03,14.4615,Lifestyle Motors,Mainstream,3.486409235952867
+2026-05-17,Suzuki,B03,12.3077,Lifestyle Motors,Mainstream,3.079380806192939
+2026-05-24,Suzuki,B03,15.6923,Lifestyle Motors,Mainstream,3.544071946085605
+2026-05-31,Suzuki,B03,9.8462,Lifestyle Motors,Mainstream,2.292950496469822
+2026-06-07,Suzuki,B03,13.5385,Lifestyle Motors,Mainstream,3.10321961470429
+2026-06-14,Suzuki,B03,10.4615,Lifestyle Motors,Mainstream,2.5348350521783733
+2026-06-21,Suzuki,B03,12.0,Lifestyle Motors,Mainstream,3.001162200061974
+2026-06-28,Suzuki,B03,8.6154,Lifestyle Motors,Mainstream,2.1510326849408985
+2026-07-05,Suzuki,B03,12.3077,Lifestyle Motors,Mainstream,2.9411385169494766
+2026-07-12,Suzuki,B03,10.1538,Lifestyle Motors,Mainstream,2.5273498793299827
+2026-07-19,Suzuki,B03,13.8462,Lifestyle Motors,Mainstream,3.248969137116202
+2026-07-26,Suzuki,B03,11.0769,Lifestyle Motors,Mainstream,2.717805479235602
+2026-08-02,Suzuki,B03,17.5385,Lifestyle Motors,Mainstream,4.26586647668884
+2026-08-09,Suzuki,B03,15.3846,Lifestyle Motors,Mainstream,3.4327790390869484
+2026-08-16,Suzuki,B03,12.6154,Lifestyle Motors,Mainstream,2.6175983347498137
+2026-08-23,Suzuki,B03,14.4615,Lifestyle Motors,Mainstream,3.4113321379969532
+2026-08-30,Suzuki,B03,14.4615,Lifestyle Motors,Mainstream,3.2022836158402264
+2026-09-06,Suzuki,B03,12.3077,Lifestyle Motors,Mainstream,2.6198502127775516
+2026-09-13,Suzuki,B03,14.1538,Lifestyle Motors,Mainstream,2.8103121686608237
+2026-09-20,Suzuki,B03,10.1538,Lifestyle Motors,Mainstream,2.00217257947573
+2026-09-27,Suzuki,B03,17.2308,Lifestyle Motors,Mainstream,3.87770689857713
+2026-10-04,Suzuki,B03,14.1538,Lifestyle Motors,Mainstream,3.1399056950139927
+2026-10-11,Suzuki,B03,19.0769,Lifestyle Motors,Mainstream,4.29184134164784
+2026-10-18,Suzuki,B03,17.2308,Lifestyle Motors,Mainstream,4.0910240262307225
+2026-10-25,Suzuki,B03,12.3077,Lifestyle Motors,Mainstream,2.7320780148487662
+2026-11-01,Suzuki,B03,13.8462,Lifestyle Motors,Mainstream,3.369247772644517
+2026-11-08,Suzuki,B03,14.1538,Lifestyle Motors,Mainstream,3.4251552824341065
+2026-11-15,Suzuki,B03,12.9231,Lifestyle Motors,Mainstream,3.1738847036297875
+2025-11-30,Toyota,B01,71.0,Toyota Trinidad & Tobago,Mainstream,16.99553017556383
+2025-12-07,Toyota,B01,72.0,Toyota Trinidad & Tobago,Mainstream,15.983725015994827
+2025-12-14,Toyota,B01,80.0,Toyota Trinidad & Tobago,Mainstream,19.748288317110113
+2025-12-21,Toyota,B01,75.0,Toyota Trinidad & Tobago,Mainstream,19.65678725275693
+2025-12-28,Toyota,B01,70.0,Toyota Trinidad & Tobago,Mainstream,18.533884972355388
+2026-01-04,Toyota,B01,79.0,Toyota Trinidad & Tobago,Mainstream,18.125522686156575
+2026-01-11,Toyota,B01,82.0,Toyota Trinidad & Tobago,Mainstream,18.627587502524378
+2026-01-18,Toyota,B01,82.0,Toyota Trinidad & Tobago,Mainstream,18.045806418673273
+2026-01-25,Toyota,B01,66.0,Toyota Trinidad & Tobago,Mainstream,15.263831864729147
+2026-02-01,Toyota,B01,80.0,Toyota Trinidad & Tobago,Mainstream,17.646775956091293
+2026-02-08,Toyota,B01,76.0,Toyota Trinidad & Tobago,Mainstream,19.033322589523607
+2026-02-15,Toyota,B01,79.0,Toyota Trinidad & Tobago,Mainstream,19.219241428704887
+2026-02-22,Toyota,B01,74.0,Toyota Trinidad & Tobago,Mainstream,17.283512906696824
+2026-03-01,Toyota,B01,71.0,Toyota Trinidad & Tobago,Mainstream,16.143705353275433
+2026-03-08,Toyota,B01,79.0,Toyota Trinidad & Tobago,Mainstream,16.870190927851958
+2026-03-15,Toyota,B01,79.0,Toyota Trinidad & Tobago,Mainstream,18.123127611364897
+2026-03-22,Toyota,B01,85.0,Toyota Trinidad & Tobago,Mainstream,17.955934446897015
+2026-03-29,Toyota,B01,85.0,Toyota Trinidad & Tobago,Mainstream,18.803995118925315
+2026-04-05,Toyota,B01,75.0,Toyota Trinidad & Tobago,Mainstream,17.111977357431563
+2026-04-12,Toyota,B01,77.0,Toyota Trinidad & Tobago,Mainstream,16.622828454137398
+2026-04-19,Toyota,B01,73.0,Toyota Trinidad & Tobago,Mainstream,17.44772732596131
+2026-04-26,Toyota,B01,67.0,Toyota Trinidad & Tobago,Mainstream,16.25396554304863
+2026-05-03,Toyota,B01,71.0,Toyota Trinidad & Tobago,Mainstream,17.215944195123086
+2026-05-10,Toyota,B01,61.0,Toyota Trinidad & Tobago,Mainstream,14.706009984657532
+2026-05-17,Toyota,B01,67.0,Toyota Trinidad & Tobago,Mainstream,16.76336878660732
+2026-05-24,Toyota,B01,77.0,Toyota Trinidad & Tobago,Mainstream,17.390283122843154
+2026-05-31,Toyota,B01,68.0,Toyota Trinidad & Tobago,Mainstream,15.835615136798754
+2026-06-07,Toyota,B01,69.0,Toyota Trinidad & Tobago,Mainstream,15.815795945975992
+2026-06-14,Toyota,B01,65.0,Toyota Trinidad & Tobago,Mainstream,15.74958451384546
+2026-06-21,Toyota,B01,60.0,Toyota Trinidad & Tobago,Mainstream,15.005811000309869
+2026-06-28,Toyota,B01,67.0,Toyota Trinidad & Tobago,Mainstream,16.728090383620053
+2026-07-05,Toyota,B01,77.0,Toyota Trinidad & Tobago,Mainstream,18.4004863463612
+2026-07-12,Toyota,B01,70.0,Toyota Trinidad & Tobago,Mainstream,17.423476092999547
+2026-07-19,Toyota,B01,83.0,Toyota Trinidad & Tobago,Mainstream,19.47570007515743
+2026-07-26,Toyota,B01,68.0,Toyota Trinidad & Tobago,Mainstream,16.684340617683734
+2026-08-02,Toyota,B01,75.0,Toyota Trinidad & Tobago,Mainstream,18.2421521653313
+2026-08-09,Toyota,B01,74.0,Toyota Trinidad & Tobago,Mainstream,16.51168368969191
+2026-08-16,Toyota,B01,86.0,Toyota Trinidad & Tobago,Mainstream,17.844337618187613
+2026-08-23,Toyota,B01,71.0,Toyota Trinidad & Tobago,Mainstream,16.748233710042783
+2026-08-30,Toyota,B01,81.0,Toyota Trinidad & Tobago,Mainstream,17.93624263617594
+2026-09-06,Toyota,B01,74.0,Toyota Trinidad & Tobago,Mainstream,15.751839559425305
+2026-09-13,Toyota,B01,73.0,Toyota Trinidad & Tobago,Mainstream,14.494537743379173
+2026-09-20,Toyota,B01,82.0,Toyota Trinidad & Tobago,Mainstream,16.169133872738268
+2026-09-27,Toyota,B01,80.0,Toyota Trinidad & Tobago,Mainstream,18.00360702266699
+2026-10-04,Toyota,B01,81.0,Toyota Trinidad & Tobago,Mainstream,17.969192817203396
+2026-10-11,Toyota,B01,59.0,Toyota Trinidad & Tobago,Mainstream,13.273573754500077
+2026-10-18,Toyota,B01,66.0,Toyota Trinidad & Tobago,Mainstream,15.670055118231753
+2026-10-25,Toyota,B01,68.0,Toyota Trinidad & Tobago,Mainstream,15.094721597838435
+2026-11-01,Toyota,B01,61.0,Toyota Trinidad & Tobago,Mainstream,14.843358764954685
+2026-11-08,Toyota,B01,66.0,Toyota Trinidad & Tobago,Mainstream,15.971700083415833
+2026-11-15,Toyota,B01,61.0,Toyota Trinidad & Tobago,Mainstream,14.981464735351198
+2025-11-30,Volkswagen,B04,7.3846,Massy Motors,Mainstream,1.767678762457305
+2025-12-07,Volkswagen,B04,4.9231,Massy Motors,Mainstream,1.092909397586724
+2025-12-14,Volkswagen,B04,10.1538,Massy Motors,Mainstream,2.506502123928408
+2025-12-21,Volkswagen,B04,5.5385,Massy Motors,Mainstream,1.4515882159919236
+2025-12-28,Volkswagen,B04,6.1538,Massy Motors,Mainstream,1.629340304898294
+2026-01-04,Volkswagen,B04,6.4615,Massy Motors,Mainstream,1.4825071498303888
+2026-01-11,Volkswagen,B04,4.9231,Massy Motors,Mainstream,1.1183594638253387
+2026-01-18,Volkswagen,B04,9.5385,Massy Motors,Mainstream,2.0991454210306713
+2026-01-25,Volkswagen,B04,11.3846,Massy Motors,Mainstream,2.6329184885938703
+2026-02-01,Volkswagen,B04,6.7692,Massy Motors,Mainstream,1.4931819475246646
+2026-02-08,Volkswagen,B04,4.6154,Massy Motors,Mainstream,1.1558736457853587
+2026-02-15,Volkswagen,B04,8.3077,Massy Motors,Mainstream,2.0211100255348304
+2026-02-22,Volkswagen,B04,8.3077,Massy Motors,Mainstream,1.9403545969589895
+2026-03-01,Volkswagen,B04,5.5385,Massy Motors,Mainstream,1.2593227056213518
+2026-03-08,Volkswagen,B04,4.9231,Massy Motors,Mainstream,1.051311860214025
+2026-03-15,Volkswagen,B04,6.4615,Massy Motors,Mainstream,1.4823112539346113
+2026-03-22,Volkswagen,B04,6.7692,Massy Motors,Mainstream,1.4299683700933559
+2026-03-29,Volkswagen,B04,6.4615,Massy Motors,Mainstream,1.429435464246305
+2026-04-05,Volkswagen,B04,7.3846,Massy Motors,Mainstream,1.6848681065825215
+2026-04-12,Volkswagen,B04,4.9231,Massy Motors,Mainstream,1.062803204708621
+2026-04-19,Volkswagen,B04,5.5385,Massy Motors,Mainstream,1.323756682121051
+2026-04-26,Volkswagen,B04,5.8462,Massy Motors,Mainstream,1.418267662056282
+2026-05-03,Volkswagen,B04,10.1538,Massy Motors,Mainstream,2.4620740023724053
+2026-05-10,Volkswagen,B04,6.1538,Massy Motors,Mainstream,1.4835712171079594
+2026-05-17,Volkswagen,B04,5.5385,Massy Motors,Mainstream,1.3857301197705172
+2026-05-24,Volkswagen,B04,6.4615,Massy Motors,Mainstream,1.4593157714058576
+2026-05-31,Volkswagen,B04,8.9231,Massy Motors,Mainstream,2.0779820209877786
+2026-06-07,Volkswagen,B04,6.4615,Massy Motors,Mainstream,1.4810690652887517
+2026-06-14,Volkswagen,B04,8.3077,Massy Motors,Mainstream,2.012966511779599
+2026-06-21,Volkswagen,B04,8.9231,Massy Motors,Mainstream,2.2316392022810834
+2026-06-28,Volkswagen,B04,9.8462,Massy Motors,Mainstream,2.458330202017907
+2026-07-05,Volkswagen,B04,6.7692,Massy Motors,Mainstream,1.617617820464782
+2026-07-12,Volkswagen,B04,5.5385,Massy Motors,Mainstream,1.378570319158257
+2026-07-19,Volkswagen,B04,9.2308,Massy Motors,Mainstream,2.165979424744135
+2026-07-26,Volkswagen,B04,8.0,Massy Motors,Mainstream,1.9628636020804393
+2026-08-02,Volkswagen,B04,8.0,Massy Motors,Mainstream,1.9458295643020054
+2026-08-09,Volkswagen,B04,9.8462,Massy Motors,Mainstream,2.1969910803438446
+2026-08-16,Volkswagen,B04,10.4615,Massy Motors,Mainstream,2.170680674333368
+2026-08-23,Volkswagen,B04,8.3077,Massy Motors,Mainstream,1.95970846750595
+2026-08-30,Volkswagen,B04,8.9231,Massy Motors,Mainstream,1.9758874897143397
+2026-09-06,Volkswagen,B04,9.8462,Massy Motors,Mainstream,2.0958886847299114
+2026-09-13,Volkswagen,B04,12.6154,Massy Motors,Mainstream,2.504854677367474
+2026-09-20,Volkswagen,B04,13.2308,Massy Motors,Mainstream,2.608909468822262
+2026-09-27,Volkswagen,B04,5.2308,Massy Motors,Mainstream,1.1771658451770814
+2026-10-04,Volkswagen,B04,4.9231,Massy Motors,Mainstream,1.0921497920786918
+2026-10-11,Volkswagen,B04,7.3846,Massy Motors,Mainstream,1.6613564872454454
+2026-10-18,Volkswagen,B04,5.8462,Massy Motors,Mainstream,1.3880344883667648
+2026-10-25,Volkswagen,B04,6.4615,Massy Motors,Mainstream,1.4343315235946037
+2026-11-01,Volkswagen,B04,7.6923,Massy Motors,Mainstream,1.871796207010835
+2026-11-08,Volkswagen,B04,1.5385,Massy Motors,Mainstream,0.3723100087626554
+2026-11-15,Volkswagen,B04,5.8462,Massy Motors,Mainstream,1.4358137563247568
+2025-11-30,Volvo,B04,4.9231,Massy Motors,Premium,1.1784604874270181
+2025-12-07,Volvo,B04,8.0,Massy Motors,Premium,1.7759694462216473
+2025-12-14,Volvo,B04,5.2308,Massy Motors,Premium,1.2912418316142449
+2025-12-21,Volvo,B04,7.6923,Massy Motors,Premium,2.016078727791762
+2025-12-28,Volvo,B04,5.2308,Massy Motors,Premium,1.3849577930485224
+2026-01-04,Volvo,B04,7.3846,Massy Motors,Premium,1.694300440863188
+2026-01-11,Volvo,B04,8.6154,Massy Motors,Premium,1.957123382551811
+2026-01-18,Volvo,B04,6.1538,Massy Motors,Premium,1.3542717504784338
+2026-01-25,Volvo,B04,5.2308,Massy Motors,Premium,1.2097280563337156
+2026-02-01,Volvo,B04,5.2308,Massy Motors,Premium,1.1538344458890293
+2026-02-08,Volvo,B04,6.4615,Massy Motors,Premium,1.6182080777921946
+2026-02-15,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-02-22,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-03-01,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-03-08,Volvo,B04,5.2308,Massy Motors,Premium,1.1170201861444053
+2026-03-15,Volvo,B04,4.6154,Massy Motors,Premium,1.0588035845252348
+2026-03-22,Volvo,B04,4.3077,Massy Motors,Premium,0.9099856331399796
+2026-03-29,Volvo,B04,4.6154,Massy Motors,Premium,1.021034812610446
+2026-04-05,Volvo,B04,5.8462,Massy Motors,Premium,1.3338672270268852
+2026-04-12,Volvo,B04,4.6154,Massy Motors,Premium,0.996376655158776
+2026-04-19,Volvo,B04,6.1538,Massy Motors,Premium,1.4708195125822014
+2026-04-26,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-05-03,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-05-10,Volvo,B04,4.0,Massy Motors,Premium,0.9643285235841005
+2026-05-17,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-05-24,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-05-31,Volvo,B04,4.6154,Massy Motors,Premium,1.0748190897408967
+2026-06-07,Volvo,B04,6.4615,Massy Motors,Premium,1.4810690652887517
+2026-06-14,Volvo,B04,4.0,Massy Motors,Premium,0.9692052008520283
+2026-06-21,Volvo,B04,6.7692,Massy Motors,Premium,1.6929555970549595
+2026-06-28,Volvo,B04,3.6923,Massy Motors,Premium,0.9218675839319451
+2026-07-05,Volvo,B04,5.2308,Massy Motors,Premium,1.2499904413057943
+2026-07-12,Volvo,B04,4.3077,Massy Motors,Premium,1.0722158280830592
+2026-07-19,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-07-26,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-08-02,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-08-09,Volvo,B04,4.6154,Massy Motors,Premium,1.029838174343298
+2026-08-16,Volvo,B04,4.3077,Massy Motors,Premium,0.8938145716031021
+2026-08-23,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-08-30,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-09-06,Volvo,B04,9.5385,Massy Motors,Premium,2.030390832940247
+2026-09-13,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-09-20,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-09-27,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-10-04,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-10-11,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-10-18,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-10-25,Volvo,B04,5.5385,Massy Motors,Premium,1.2294428760239438
+2026-11-01,Volvo,B04,0.0,Massy Motors,Premium,0.0
+2026-11-08,Volvo,B04,5.8462,Massy Motors,Premium,1.4147538337525098
+2026-11-15,Volvo,B04,3.6923,Massy Motors,Premium,0.9068206924973317
+2025-11-30,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-07,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-14,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-21,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2025-12-28,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-04,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-11,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-18,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-01-25,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-01,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-08,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-15,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-02-22,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-01,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-08,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-15,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-22,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-03-29,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-05,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-12,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-19,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-04-26,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-03,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-10,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-17,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-24,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-05-31,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-07,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-14,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-21,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-06-28,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-05,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-12,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-19,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-07-26,XPeng,B06,4.0,Southern Sales & Service,Chinese-owned challengers,0.9814318010402197
+2026-08-02,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-09,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-16,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-23,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-08-30,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-06,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-13,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-20,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-09-27,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-10-04,XPeng,B06,4.3077,Southern Sales & Service,Chinese-owned challengers,0.9556282950452724
+2026-10-11,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-10-18,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-10-25,XPeng,B06,0.0,Southern Sales & Service,Chinese-owned challengers,0.0
+2026-11-01,XPeng,B06,6.7692,Southern Sales & Service,Chinese-owned challengers,1.6471748221595286
+2026-11-08,XPeng,B06,0.9231,Southern Sales & Service,Chinese-owned challengers,0.22338600525759328
+2026-11-15,XPeng,B06,2.7692,Southern Sales & Service,Chinese-owned challengers,0.6801093794284351
