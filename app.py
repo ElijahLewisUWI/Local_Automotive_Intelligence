@@ -159,7 +159,7 @@ def overview(dealers, brands, focus):
     st.write(summary)
     left, right = st.columns(2, gap="medium")
     with left.container(border=True):
-        st.markdown("#### Share by brand portfolio")
+        st.markdown("#### Share of search interest by brand portfolio")
         st.caption("Each dealership’s brands as a percentage of the 51-week index")
         bars(dealers, "dealer", "share_pct", focus)
     with right.container(border=True):
